@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "241CEDD9-0E1B-4B32-A33A-952F3E00293D",
-  "iconId": "ic_lib_screeb",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "面向应用的用户研究与反馈 SDK。",
-        "dev_team": "Screeb",
         "label": "Screeb",
+        "dev_team": "Screeb",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "面向应用的用户研究与反馈 SDK。",
         "source_link": "https://github.com/ScreebApp/sdk"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "User research and feedback SDK for applications.",
-        "dev_team": "Screeb",
         "label": "Screeb",
+        "dev_team": "Screeb",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "User research and feedback SDK for applications.",
         "source_link": "https://github.com/ScreebApp/sdk"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

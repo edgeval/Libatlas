@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "可集成到 Android 和 iOS 应用中的跨平台图像转码库，为移动平台提供高效的图像操作。",
-        "dev_team": "Facebook",
         "label": "Spectrum",
+        "dev_team": "Facebook",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "可集成到 Android 和 iOS 应用中的跨平台图像转码库，为移动平台提供高效的图像操作。",
         "source_link": "https://github.com/facebookincubator/spectrum"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "A cross-platform image transcoding library for efficient image operations in Android and iOS applications.",
-        "dev_team": "Facebook",
         "label": "Spectrum",
+        "dev_team": "Facebook",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "A cross-platform image transcoding library for efficient image operations in Android and iOS applications.",
         "source_link": "https://github.com/facebookincubator/spectrum"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libspectrum.so"
         ],
-        "negative": []
+        "negative": [
+          "libspectrum.so.backup",
+          "LIBSPECTRUM.SO"
+        ]
       }
     },
     {
@@ -62,7 +65,10 @@
         "positive": [
           "libspectrumcpp.so"
         ],
-        "negative": []
+        "negative": [
+          "libspectrumcpp.so.backup",
+          "LIBSPECTRUMCPP.SO"
+        ]
       }
     },
     {
@@ -80,7 +86,10 @@
         "positive": [
           "libspectrumfbjni.so"
         ],
-        "negative": []
+        "negative": [
+          "libspectrumfbjni.so.backup",
+          "LIBSPECTRUMFBJNI.SO"
+        ]
       }
     },
     {
@@ -98,7 +107,10 @@
         "positive": [
           "libspectrumpluginjpeg.so"
         ],
-        "negative": []
+        "negative": [
+          "libspectrumpluginjpeg.so.backup",
+          "LIBSPECTRUMPLUGINJPEG.SO"
+        ]
       }
     },
     {
@@ -116,7 +128,10 @@
         "positive": [
           "libspectrumpluginpng.so"
         ],
-        "negative": []
+        "negative": [
+          "libspectrumpluginpng.so.backup",
+          "LIBSPECTRUMPLUGINPNG.SO"
+        ]
       }
     },
     {
@@ -134,7 +149,10 @@
         "positive": [
           "libspectrumpluginwebp.so"
         ],
-        "negative": []
+        "negative": [
+          "libspectrumpluginwebp.so.backup",
+          "LIBSPECTRUMPLUGINWEBP.SO"
+        ]
       }
     },
     {
@@ -152,7 +170,10 @@
         "positive": [
           "libspectrumpluginplatform.so"
         ],
-        "negative": []
+        "negative": [
+          "libspectrumpluginplatform.so.backup",
+          "LIBSPECTRUMPLUGINPLATFORM.SO"
+        ]
       }
     },
     {
@@ -170,7 +191,10 @@
         "positive": [
           "libspectrumpluginavif.so"
         ],
-        "negative": []
+        "negative": [
+          "libspectrumpluginavif.so.backup",
+          "LIBSPECTRUMPLUGINAVIF.SO"
+        ]
       }
     }
   ],

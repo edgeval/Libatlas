@@ -4,30 +4,30 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Bugsnag 的 Android 崩溃报告库会自动检测 Android 应用程序中的崩溃，收集诊断信息并立即通知您的开发团队，以帮助您尽快理解和解决问题。",
-        "dev_team": "Bugsnag",
         "label": "Bugsnag",
+        "dev_team": "Bugsnag",
         "rule_contributors": [
           "su1216",
           "WOLFRAZOR"
         ],
+        "description": "Bugsnag 的 Android 崩溃报告库会自动检测 Android 应用程序中的崩溃，收集诊断信息并立即通知您的开发团队，以帮助您尽快理解和解决问题。",
         "source_link": "https://github.com/bugsnag/bugsnag-android"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Bugsnag's Android crash reporting library automatically detects crashes in Android applications, collects diagnostic information, and immediately notifies your development team to help you understand and resolve issues as soon as possible.",
-        "dev_team": "Bugsnag",
         "label": "Bugsnag",
+        "dev_team": "Bugsnag",
         "rule_contributors": [
           "su1216",
           "WOLFRAZOR"
         ],
+        "description": "Bugsnag's Android crash reporting library automatically detects crashes in Android applications, collects diagnostic information, and immediately notifies your development team to help you understand and resolve issues as soon as possible.",
         "source_link": "https://github.com/bugsnag/bugsnag-android"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -81,6 +81,24 @@
       "examples": {
         "positive": [
           "libbugsnag-root-detection.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3200,
+      "type": 4,
+      "name": "com.bugsnag.android.internal.BugsnagContentProvider",
+      "mode": "exact",
+      "priority": 3200,
+      "label": "Bugsnag",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "providers-libs/com.bugsnag.android.internal.BugsnagContentProvider.json",
+      "examples": {
+        "positive": [
+          "com.bugsnag.android.internal.BugsnagContentProvider"
         ],
         "negative": []
       }

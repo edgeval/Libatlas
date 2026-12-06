@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "此来源链接对应 pangweiwei/slua 的 Lua/C# 绑定实现；Neopallium/slua 编译器项目也可产生同名共享库。仅凭 libslua.so 文件名无法唯一判定具体实现。",
-        "dev_team": "多个实现",
         "label": "slua",
+        "dev_team": "多个实现",
         "rule_contributors": [
           "ghost"
         ],
+        "description": "此来源链接对应 pangweiwei/slua 的 Lua/C# 绑定实现；Neopallium/slua 编译器项目也可产生同名共享库。仅凭 libslua.so 文件名无法唯一判定具体实现。",
         "source_link": "https://github.com/pangweiwei/slua"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "The linked source corresponds to the Lua/C# binding implementation in pangweiwei/slua; the Neopallium/slua compiler project can also produce a shared library with the same name. The filename libslua.so alone does not uniquely identify an implementation.",
-        "dev_team": "Multiple implementations",
         "label": "slua",
+        "dev_team": "Multiple implementations",
         "rule_contributors": [
           "ghost"
         ],
+        "description": "The linked source corresponds to the Lua/C# binding implementation in pangweiwei/slua; the Neopallium/slua compiler project can also produce a shared library with the same name. The filename libslua.so alone does not uniquely identify an implementation.",
         "source_link": "https://github.com/pangweiwei/slua"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libslua.so"
         ],
-        "negative": []
+        "negative": [
+          "libslua.so.backup",
+          "LIBSLUA.SO"
+        ]
       }
     }
   ],

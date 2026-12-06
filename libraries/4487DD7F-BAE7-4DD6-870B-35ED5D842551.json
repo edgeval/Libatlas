@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Agora 的底层支持库，由实时音视频（RTC）和实时消息（RTM）SDK 共用。",
-        "dev_team": "Agora",
         "label": "Agora AOSL",
+        "dev_team": "Agora",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "Agora 的底层支持库，由实时音视频（RTC）和实时消息（RTM）SDK 共用。",
         "source_link": "https://github.com/AgoraIO-Community/aosl"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "A low-level support library shared by Agora real-time communication (RTC) and real-time messaging (RTM) SDKs.",
-        "dev_team": "Agora",
         "label": "Agora AOSL",
+        "dev_team": "Agora",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "A low-level support library shared by Agora real-time communication (RTC) and real-time messaging (RTM) SDKs.",
         "source_link": "https://github.com/AgoraIO-Community/aosl"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libaosl.so"
         ],
-        "negative": []
+        "negative": [
+          "libaosl.so.backup",
+          "LIBAOSL.SO"
+        ]
       }
     }
   ],

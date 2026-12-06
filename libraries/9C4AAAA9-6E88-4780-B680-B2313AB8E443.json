@@ -4,28 +4,28 @@
   "iconId": "ic_lib_bytedance",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "字节跳动的 ByteVC1 视频编码组件，可随不同音视频 SDK 使用。",
-        "dev_team": "ByteDance",
         "label": "ByteVC1 Encoder",
+        "dev_team": "ByteDance",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "字节跳动的 ByteVC1 视频编码组件，可随不同音视频 SDK 使用。",
         "source_link": "https://docs.byteplus.com/en/docs/byteplus-rtc/1108726"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "ByteDance ByteVC1 video encoder component used by audio and video SDKs.",
-        "dev_team": "ByteDance",
         "label": "ByteVC1 Encoder",
+        "dev_team": "ByteDance",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "ByteDance ByteVC1 video encoder component used by audio and video SDKs.",
         "source_link": "https://docs.byteplus.com/en/docs/byteplus-rtc/1108726"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libbytevc1enc.so"
         ],
-        "negative": []
+        "negative": [
+          "libbytevc1enc.so.backup",
+          "LIBBYTEVC1ENC.SO"
+        ]
       }
     }
   ],

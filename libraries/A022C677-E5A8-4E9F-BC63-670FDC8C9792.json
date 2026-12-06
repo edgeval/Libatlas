@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Suwayomi-next 的 Android JNI 服务核心，将 Rust 漫画服务嵌入 Android 宿主应用。",
-        "dev_team": "576576",
         "label": "Suwayomi-next",
+        "dev_team": "576576",
         "rule_contributors": [
           "576576"
         ],
+        "description": "Suwayomi-next 的 Android JNI 服务核心，将 Rust 漫画服务嵌入 Android 宿主应用。",
         "source_link": "https://github.com/576576/Suwayomi-next"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Android JNI server core for Suwayomi-next, embedding its Rust manga service in the Android host app.",
-        "dev_team": "576576",
         "label": "Suwayomi-next",
+        "dev_team": "576576",
         "rule_contributors": [
           "576576"
         ],
+        "description": "Android JNI server core for Suwayomi-next, embedding its Rust manga service in the Android host app.",
         "source_link": "https://github.com/576576/Suwayomi-next"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libsuwayomi_android.so"
         ],
-        "negative": []
+        "negative": [
+          "libsuwayomi_android.so.backup",
+          "LIBSUWAYOMI_ANDROID.SO"
+        ]
       }
     }
   ],

@@ -4,28 +4,28 @@
   "iconId": "ic_lib_aliyun",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "阿里云短视频 SDK 依赖的第三方库。",
-        "dev_team": "Alibaba",
         "label": "阿里云短视频 SDK",
+        "dev_team": "Alibaba",
         "rule_contributors": [
           "yfdyh000"
         ],
+        "description": "阿里云短视频 SDK 依赖的第三方库。",
         "source_link": "https://help.aliyun.com/document_detail/94451.html"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Alibaba Cloud Short Video SDK relies on third-party libraries.",
-        "dev_team": "Alibaba",
         "label": "Alibaba Cloud Short Video SDK",
+        "dev_team": "Alibaba",
         "rule_contributors": [
           "yfdyh000"
         ],
+        "description": "Alibaba Cloud Short Video SDK relies on third-party libraries.",
         "source_link": "https://help.aliyun.com/document_detail/94451.html"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -63,6 +63,27 @@
           "libaliresample.so"
         ],
         "negative": []
+      }
+    },
+    {
+      "id": 3267,
+      "type": 5,
+      "name": "com\\.aliyun\\.svideosdk(?:\\..+)?",
+      "mode": "regex",
+      "priority": 3267,
+      "label": "阿里云短视频 SDK",
+      "iconId": "ic_lib_aliyun",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": null,
+      "examples": {
+        "positive": [
+          "com.aliyun.svideosdk",
+          "com.aliyun.svideosdk.common"
+        ],
+        "negative": [
+          "com.aliyun.svideosdkextra"
+        ]
       }
     }
   ],

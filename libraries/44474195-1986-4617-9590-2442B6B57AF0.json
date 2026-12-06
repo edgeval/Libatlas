@@ -4,28 +4,28 @@
   "iconId": "ic_lib_bytedance",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "火山引擎点播 Android 播放器 SDK 使用的原生媒体组件，可与其他字节音视频 SDK 共享。",
-        "dev_team": "ByteDance",
         "label": "火山引擎点播 SDK",
+        "dev_team": "ByteDance",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "火山引擎点播 Android 播放器 SDK 使用的原生媒体组件，可与其他字节音视频 SDK 共享。",
         "source_link": "https://docs.volcengine.com/docs/video_on_demand/IntegratedSDK?lang=zh"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Native media components used by the Volcengine VOD Android player SDK and shared with other ByteDance media SDKs.",
-        "dev_team": "ByteDance",
         "label": "火山引擎点播 SDK",
+        "dev_team": "ByteDance",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "Native media components used by the Volcengine VOD Android player SDK and shared with other ByteDance media SDKs.",
         "source_link": "https://docs.volcengine.com/docs/video_on_demand/IntegratedSDK?lang=zh"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -172,6 +172,50 @@
         ],
         "negative": []
       }
+    },
+    {
+      "id": 3158,
+      "type": 0,
+      "name": "libavmdl_lite.so",
+      "mode": "exact",
+      "priority": 3158,
+      "label": "火山引擎点播 SDK",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libavmdl_lite.so.json",
+      "examples": {
+        "positive": [
+          "libavmdl_lite.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "locale": "zh-Hans",
+          "data": {
+            "label": "火山引擎点播 SDK",
+            "dev_team": "ByteDance",
+            "rule_contributors": [
+              "Super12138"
+            ],
+            "description": "字节跳动的视频加载组件。DCloud 的穿山甲 GroMore 集成同时包含此库和 libttmplayer_lite.so。",
+            "source_link": "https://uniapp.dcloud.net.cn/tutorial/android-16kb.html#uni-ad"
+          }
+        },
+        {
+          "locale": "en",
+          "data": {
+            "label": "ByteDance video components",
+            "dev_team": "ByteDance",
+            "rule_contributors": [
+              "Super12138"
+            ],
+            "description": "ByteDance video loading component. DCloud lists this file and libttmplayer_lite.so in its Pangle GroMore integration.",
+            "source_link": "https://uniapp.dcloud.net.cn/tutorial/android-16kb.html#uni-ad"
+          }
+        }
+      ]
     }
   ],
   "unreferencedDescriptions": []

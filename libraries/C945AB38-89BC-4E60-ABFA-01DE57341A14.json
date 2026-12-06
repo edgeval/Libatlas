@@ -4,10 +4,10 @@
   "iconId": "ic_lib_unreal_engine",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "虚幻引擎是 Epic Games 开发的实时 3D 创作工具，用于游戏、影视和可视化。Unreal Engine 4 和 Unreal Engine 5 是不同的主要版本；UE5 引入了 Nanite 虚拟化几何体和 Lumen 动态全局光照。Android 库文件名（如 libUE4.so 或 libUnreal.so）本身不能验证应用使用的引擎版本，也不能证明应用启用了某项渲染功能。",
-        "dev_team": "Epic Games",
         "label": "Unreal Engine",
+        "dev_team": "Epic Games",
         "rule_contributors": [
           "Absinthe",
           "WOLFRAZOR",
@@ -15,15 +15,15 @@
           "velazquezamalia",
           "ENDDREAM-ZM"
         ],
+        "description": "虚幻引擎是 Epic Games 开发的实时 3D 创作工具，用于游戏、影视和可视化。Unreal Engine 4 和 Unreal Engine 5 是不同的主要版本；UE5 引入了 Nanite 虚拟化几何体和 Lumen 动态全局光照。Android 库文件名（如 libUE4.so 或 libUnreal.so）本身不能验证应用使用的引擎版本，也不能证明应用启用了某项渲染功能。",
         "source_link": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5.0-release-notes?application_version=5.0"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Unreal Engine is Epic Games’ real-time 3D creation tool for games, film and visualization. Unreal Engine 4 and Unreal Engine 5 are distinct major versions; UE5 introduced Nanite virtualized geometry and Lumen dynamic global illumination. An Android library filename (such as libUE4.so or libUnreal.so) alone does not verify the engine version used by an app or establish that a rendering feature is enabled.",
-        "dev_team": "Epic Games",
         "label": "Unreal Engine",
+        "dev_team": "Epic Games",
         "rule_contributors": [
           "Absinthe",
           "WOLFRAZOR",
@@ -31,9 +31,9 @@
           "velazquezamalia",
           "ENDDREAM-ZM"
         ],
+        "description": "Unreal Engine is Epic Games’ real-time 3D creation tool for games, film and visualization. Unreal Engine 4 and Unreal Engine 5 are distinct major versions; UE5 introduced Nanite virtualized geometry and Lumen dynamic global illumination. An Android library filename (such as libUE4.so or libUnreal.so) alone does not verify the engine version used by an app or establish that a rendering feature is enabled.",
         "source_link": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5.0-release-notes?application_version=5.0"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -43,7 +43,7 @@
       "name": "libUE4.so",
       "mode": "exact",
       "priority": 148,
-      "label": "Unreal Engine",
+      "label": "Unreal Engine 4",
       "iconId": "ic_lib_unreal_engine",
       "regexName": null,
       "hasDetail": true,
@@ -53,7 +53,33 @@
           "libUE4.so"
         ],
         "negative": []
-      }
+      },
+      "detailData": [
+        {
+          "locale": "zh-Hans",
+          "data": {
+            "label": "Unreal Engine 4",
+            "dev_team": "Epic Games",
+            "rule_contributors": [
+              "chy2240"
+            ],
+            "description": "Epic Games 的虚幻引擎 4。规则匹配 UE4 的 Android 原生文件名。",
+            "source_link": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-4-27-documentation"
+          }
+        },
+        {
+          "locale": "en",
+          "data": {
+            "label": "Unreal Engine 4",
+            "dev_team": "Epic Games",
+            "rule_contributors": [
+              "chy2240"
+            ],
+            "description": "Unreal Engine 4 from Epic Games. Matches an Android native filename used by UE4.",
+            "source_link": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-4-27-documentation"
+          }
+        }
+      ]
     },
     {
       "id": 1817,
@@ -61,7 +87,7 @@
       "name": "libUE4Bundle-Splittables.so",
       "mode": "exact",
       "priority": 1817,
-      "label": "Unreal Engine",
+      "label": "Unreal Engine 4",
       "iconId": "ic_lib_unreal_engine",
       "regexName": null,
       "hasDetail": true,
@@ -71,7 +97,33 @@
           "libUE4Bundle-Splittables.so"
         ],
         "negative": []
-      }
+      },
+      "detailData": [
+        {
+          "locale": "zh-Hans",
+          "data": {
+            "label": "Unreal Engine 4",
+            "dev_team": "Epic Games",
+            "rule_contributors": [
+              "chy2240"
+            ],
+            "description": "Epic Games 的虚幻引擎 4。规则匹配 UE4 的 Android 原生文件名。",
+            "source_link": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-4-27-documentation"
+          }
+        },
+        {
+          "locale": "en",
+          "data": {
+            "label": "Unreal Engine 4",
+            "dev_team": "Epic Games",
+            "rule_contributors": [
+              "chy2240"
+            ],
+            "description": "Unreal Engine 4 from Epic Games. Matches an Android native filename used by UE4.",
+            "source_link": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-4-27-documentation"
+          }
+        }
+      ]
     },
     {
       "id": 2676,
@@ -89,7 +141,33 @@
           "libunreal.so"
         ],
         "negative": []
-      }
+      },
+      "detailData": [
+        {
+          "locale": "zh-Hans",
+          "data": {
+            "label": "Unreal Engine",
+            "dev_team": "Epic Games",
+            "rule_contributors": [
+              "chy2240"
+            ],
+            "description": "Epic Games 的虚幻引擎运行库。虚幻引擎 5 的 Android 构建使用过这一名称，确切的大版本需要进一步证据。",
+            "source_link": "https://dev.epicgames.com/documentation/unreal-engine/"
+          }
+        },
+        {
+          "locale": "en",
+          "data": {
+            "label": "Unreal Engine",
+            "dev_team": "Epic Games",
+            "rule_contributors": [
+              "chy2240"
+            ],
+            "description": "Unreal Engine runtime from Epic Games. Android builds of Unreal Engine 5 use this filename; establishing the exact major version requires further evidence.",
+            "source_link": "https://dev.epicgames.com/documentation/unreal-engine/"
+          }
+        }
+      ]
     },
     {
       "id": 2917,
@@ -107,7 +185,33 @@
           "libUnreal.so"
         ],
         "negative": []
-      }
+      },
+      "detailData": [
+        {
+          "locale": "zh-Hans",
+          "data": {
+            "label": "Unreal Engine",
+            "dev_team": "Epic Games",
+            "rule_contributors": [
+              "chy2240"
+            ],
+            "description": "Epic Games 的虚幻引擎运行库。虚幻引擎 5 的 Android 构建使用过这一名称，确切的大版本需要进一步证据。",
+            "source_link": "https://dev.epicgames.com/documentation/unreal-engine/"
+          }
+        },
+        {
+          "locale": "en",
+          "data": {
+            "label": "Unreal Engine",
+            "dev_team": "Epic Games",
+            "rule_contributors": [
+              "chy2240"
+            ],
+            "description": "Unreal Engine runtime from Epic Games. Android builds of Unreal Engine 5 use this filename; establishing the exact major version requires further evidence.",
+            "source_link": "https://dev.epicgames.com/documentation/unreal-engine/"
+          }
+        }
+      ]
     }
   ],
   "unreferencedDescriptions": []

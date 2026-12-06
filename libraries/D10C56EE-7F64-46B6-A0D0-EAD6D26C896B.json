@@ -4,28 +4,28 @@
   "iconId": "ic_lib_tencent_ad",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "腾讯广告汇聚腾讯公司全量的应用场景，拥有核心行业数据、营销技术与专业服务能力。",
-        "dev_team": "Tencent",
         "label": "腾讯广告 SDK",
+        "dev_team": "Tencent",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "腾讯广告汇聚腾讯公司全量的应用场景，拥有核心行业数据、营销技术与专业服务能力。",
         "source_link": "https://developers.e.qq.com/"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Tencent Advertising aggregates all application scenarios of Tencent, possessing core industry data, marketing technology, and professional service capabilities.",
-        "dev_team": "Tencent",
         "label": "Tencent Ad SDK",
+        "dev_team": "Tencent",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "Tencent Advertising aggregates all application scenarios of Tencent, possessing core industry data, marketing technology, and professional service capabilities.",
         "source_link": "https://developers.e.qq.com/"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -313,6 +313,42 @@
       "examples": {
         "positive": [
           "com.qq.e.tg.PortraitADActivity"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3271,
+      "type": 0,
+      "name": "libyaqbasic.so",
+      "mode": "exact",
+      "priority": 3271,
+      "label": "腾讯广告 SDK",
+      "iconId": "ic_lib_tencent_ad",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libyaqbasic.so.json",
+      "examples": {
+        "positive": [
+          "libyaqbasic.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3272,
+      "type": 0,
+      "name": "libyaqpro.so",
+      "mode": "exact",
+      "priority": 3272,
+      "label": "腾讯广告 SDK",
+      "iconId": "ic_lib_tencent_ad",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libyaqpro.so.json",
+      "examples": {
+        "positive": [
+          "libyaqpro.so"
         ],
         "negative": []
       }

@@ -4,28 +4,28 @@
   "iconId": "ic_lib_bytedance",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "字节跳动的 ByteVC2 解码组件，已在 veImageX 图像解码扩展中分发。",
-        "dev_team": "ByteDance",
         "label": "ByteVC2 Decoder",
+        "dev_team": "ByteDance",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "字节跳动的 ByteVC2 解码组件，已在 veImageX 图像解码扩展中分发。",
         "source_link": "https://docs.volcengine.com/docs/veImageX/Integrationpreparation?lang=zh"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "ByteDance ByteVC2 decoding component, distributed with the veImageX image decoding extension.",
-        "dev_team": "ByteDance",
         "label": "ByteVC2 Decoder",
+        "dev_team": "ByteDance",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "ByteDance ByteVC2 decoding component, distributed with the veImageX image decoding extension.",
         "source_link": "https://docs.volcengine.com/docs/veImageX/Integrationpreparation?lang=zh"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libbyteVC2dec.so"
         ],
-        "negative": []
+        "negative": [
+          "libbyteVC2dec.so.backup",
+          "LIBBYTEVC2DEC.SO"
+        ]
       }
     }
   ],

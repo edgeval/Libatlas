@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "用于 Android 应用广告聚合与变现的 SDK。",
-        "dev_team": "南京亿帆数字科技有限公司",
         "label": "亿帆广告 SDK",
+        "dev_team": "南京亿帆数字科技有限公司",
         "rule_contributors": [
           "saewacgd-glitch"
         ],
+        "description": "用于 Android 应用广告聚合与变现的 SDK。",
         "source_link": "https://github.com/com-yifan/ads-android"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "An SDK for advertising mediation and monetization in Android applications.",
-        "dev_team": "南京亿帆数字科技有限公司",
         "label": "Yifan Ads SDK",
+        "dev_team": "南京亿帆数字科技有限公司",
         "rule_contributors": [
           "saewacgd-glitch"
         ],
+        "description": "An SDK for advertising mediation and monetization in Android applications.",
         "source_link": "https://github.com/com-yifan/ads-android"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libyf_ads.so"
         ],
-        "negative": []
+        "negative": [
+          "libyf_ads.so.backup",
+          "LIBYF_ADS.SO"
+        ]
       }
     }
   ],

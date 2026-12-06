@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "C37D370A-1DCD-458E-9A49-3D1E5D73BD8C",
-  "iconId": "ic_lib_braze",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "客户互动 SDK，支持推送、应用内消息及内容卡片。",
-        "dev_team": "Braze",
         "label": "Braze",
+        "dev_team": "Braze",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "客户互动 SDK，支持推送、应用内消息及内容卡片。",
         "source_link": "https://github.com/braze-inc/braze-android-sdk"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Customer engagement SDK supporting push, in-app messaging and Content Cards.",
-        "dev_team": "Braze",
         "label": "Braze",
+        "dev_team": "Braze",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "Customer engagement SDK supporting push, in-app messaging and Content Cards.",
         "source_link": "https://github.com/braze-inc/braze-android-sdk"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

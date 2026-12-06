@@ -4,30 +4,30 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "MuPDF 是一个轻量级的 PDF、XPS 和电子书查看器。",
-        "dev_team": "Artifex Software Inc.",
         "label": "MuPDF",
+        "dev_team": "Artifex Software Inc.",
         "rule_contributors": [
           "XieyilinMain",
           "nnxfb"
         ],
+        "description": "MuPDF 是一个轻量级的 PDF、XPS 和电子书查看器。",
         "source_link": "https://mupdf.com/"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "MuPDF is a lightweight PDF, XPS, and E-book viewer.",
-        "dev_team": "Artifex Software Inc.",
         "label": "MuPDF",
+        "dev_team": "Artifex Software Inc.",
         "rule_contributors": [
           "XieyilinMain",
           "nnxfb"
         ],
+        "description": "MuPDF is a lightweight PDF, XPS, and E-book viewer.",
         "source_link": "https://mupdf.com/"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -64,7 +64,9 @@
         "positive": [
           "libmupdf.so"
         ],
-        "negative": []
+        "negative": [
+          "libmupdf.so.other"
+        ]
       }
     }
   ],

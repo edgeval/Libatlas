@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "5081055F-8744-4C3E-A0AD-0E5281436038",
-  "iconId": "ic_lib_rn_executorch",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "基于 ExecuTorch 的 React Native 端侧机器学习库。",
-        "dev_team": "Software Mansion",
         "label": "React Native ExecuTorch",
+        "dev_team": "Software Mansion",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "基于 ExecuTorch 的 React Native 端侧机器学习库。",
         "source_link": "https://github.com/software-mansion/react-native-executorch"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "On-device machine learning for React Native powered by ExecuTorch.",
-        "dev_team": "Software Mansion",
         "label": "React Native ExecuTorch",
+        "dev_team": "Software Mansion",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "On-device machine learning for React Native powered by ExecuTorch.",
         "source_link": "https://github.com/software-mansion/react-native-executorch"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

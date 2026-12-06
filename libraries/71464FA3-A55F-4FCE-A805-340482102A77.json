@@ -4,30 +4,30 @@
   "iconId": "ic_lib_jetpack",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "利用多个 Android 平台版本中的图形工具降低画面延迟。",
-        "dev_team": "Google",
         "label": "Jetpack Graphics",
+        "dev_team": "Google",
         "rule_contributors": [
           "WOLFRAZOR",
           "Absinthe"
         ],
+        "description": "利用多个 Android 平台版本中的图形工具降低画面延迟。",
         "source_link": "https://developer.android.com/jetpack/androidx/releases/graphics"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Utilizes graphical tools across multiple Android platform versions to reduce screen latency.",
-        "dev_team": "Google",
         "label": "Jetpack Graphics",
+        "dev_team": "Google",
         "rule_contributors": [
           "WOLFRAZOR",
           "Absinthe"
         ],
+        "description": "Utilizes graphical tools across multiple Android platform versions to reduce screen latency.",
         "source_link": "https://developer.android.com/jetpack/androidx/releases/graphics"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -65,6 +65,27 @@
           "libgraphics-core.so"
         ],
         "negative": []
+      }
+    },
+    {
+      "id": 3285,
+      "type": 5,
+      "name": "androidx\\.graphics(?:\\..+)?",
+      "mode": "regex",
+      "priority": 3285,
+      "label": "Jetpack Graphics",
+      "iconId": "ic_lib_jetpack",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": null,
+      "examples": {
+        "positive": [
+          "androidx.graphics",
+          "androidx.graphics.path.PathIterator"
+        ],
+        "negative": [
+          "androidx.graphicsextra"
+        ]
       }
     }
   ],

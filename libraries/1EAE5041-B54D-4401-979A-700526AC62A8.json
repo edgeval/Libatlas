@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "使用 C/C++ 实现的大语言模型推理库。",
-        "dev_team": "ggml-org",
         "label": "llama.cpp",
+        "dev_team": "ggml-org",
         "rule_contributors": [
           "Straosp"
         ],
+        "description": "使用 C/C++ 实现的大语言模型推理库。",
         "source_link": "https://github.com/ggml-org/llama.cpp"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Large language model inference library implemented in C/C++.",
-        "dev_team": "ggml-org",
         "label": "llama.cpp",
+        "dev_team": "ggml-org",
         "rule_contributors": [
           "Straosp"
         ],
+        "description": "Large language model inference library implemented in C/C++.",
         "source_link": "https://github.com/ggml-org/llama.cpp"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -62,7 +62,9 @@
         "positive": [
           "libllama-common.so"
         ],
-        "negative": []
+        "negative": [
+          "libllama-common.so.other"
+        ]
       }
     }
   ],

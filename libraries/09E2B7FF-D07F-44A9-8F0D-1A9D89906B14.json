@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "09E2B7FF-D07F-44A9-8F0D-1A9D89906B14",
-  "iconId": "ic_lib_maa_framework",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "基于图像识别的自动化黑盒测试框架。",
-        "dev_team": "MaaXYZ",
         "label": "MaaFramework",
+        "dev_team": "MaaXYZ",
         "rule_contributors": [
           "Manicsteiner"
         ],
+        "description": "基于图像识别的自动化黑盒测试框架。",
         "source_link": "https://github.com/MaaXYZ/MaaFramework"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Automation black-box testing framework based on image recognition.",
-        "dev_team": "MaaXYZ",
         "label": "MaaFramework",
+        "dev_team": "MaaXYZ",
         "rule_contributors": [
           "Manicsteiner"
         ],
+        "description": "Automation black-box testing framework based on image recognition.",
         "source_link": "https://github.com/MaaXYZ/MaaFramework"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

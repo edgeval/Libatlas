@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "F3CF4F3D-8A2F-4BBC-97CC-5A8EAA45337B",
-  "iconId": "ic_lib_bidmachine",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "为移动应用提供广告变现和广告展示功能的 SDK。",
-        "dev_team": "BidMachine",
         "label": "BidMachine",
+        "dev_team": "BidMachine",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "为移动应用提供广告变现和广告展示功能的 SDK。",
         "source_link": "https://github.com/appodeal/BidMachine-Android-SDK"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Advertising monetization and rendering SDK for mobile applications.",
-        "dev_team": "BidMachine",
         "label": "BidMachine",
+        "dev_team": "BidMachine",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "Advertising monetization and rendering SDK for mobile applications.",
         "source_link": "https://github.com/appodeal/BidMachine-Android-SDK"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

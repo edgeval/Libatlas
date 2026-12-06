@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": ".NET 的执行引擎，包含 JIT 编译器、垃圾回收器和类型系统。",
-        "dev_team": "Microsoft .NET Team",
         "label": "CoreCLR",
+        "dev_team": "Microsoft .NET Team",
         "rule_contributors": [
           "RegulusSource"
         ],
+        "description": ".NET 的执行引擎，包含 JIT 编译器、垃圾回收器和类型系统。",
         "source_link": "https://github.com/dotnet/runtime"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "The execution engine for .NET, including the JIT compiler, garbage collector, and type system.",
-        "dev_team": "Microsoft .NET Team",
         "label": "CoreCLR",
+        "dev_team": "Microsoft .NET Team",
         "rule_contributors": [
           "RegulusSource"
         ],
+        "description": "The execution engine for .NET, including the JIT compiler, garbage collector, and type system.",
         "source_link": "https://github.com/dotnet/runtime"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libcoreclr.so"
         ],
-        "negative": []
+        "negative": [
+          "libcoreclr.so.backup",
+          "LIBCORECLR.SO"
+        ]
       }
     }
   ],

@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "2C9B0880-F874-4C98-8A28-2B278C668BD6",
-  "iconId": "ic_lib_bricks",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "为 React Native 提供 llama.cpp 原生推理绑定。",
-        "dev_team": "BRICKS",
         "label": "llama.rn",
+        "dev_team": "BRICKS",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "为 React Native 提供 llama.cpp 原生推理绑定。",
         "source_link": "https://github.com/mybigday/llama.rn"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Native llama.cpp inference bindings for React Native.",
-        "dev_team": "BRICKS",
         "label": "llama.rn",
+        "dev_team": "BRICKS",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "Native llama.cpp inference bindings for React Native.",
         "source_link": "https://github.com/mybigday/llama.rn"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

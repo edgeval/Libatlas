@@ -4,28 +4,28 @@
   "iconId": "ic_lib_netease",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "网易七鱼提供了丰富的 SDK 和服务端 API，方便企业快速使用七鱼，同时也可以根据自己的业务场景，进行一定程度的个性化开发。",
-        "dev_team": "Netease",
         "label": "七鱼 SDK",
+        "dev_team": "Netease",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "网易七鱼提供了丰富的 SDK 和服务端 API，方便企业快速使用七鱼，同时也可以根据自己的业务场景，进行一定程度的个性化开发。",
         "source_link": "https://qiyukf.com/docs"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "NetEase Qiyu provides rich SDKs and server-side APIs, allowing enterprises to quickly use Qiyu while also enabling a certain degree of personalized development according to their business scenarios.",
-        "dev_team": "Netease",
         "label": "Qiyu SDK",
+        "dev_team": "Netease",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "NetEase Qiyu provides rich SDKs and server-side APIs, allowing enterprises to quickly use Qiyu while also enabling a certain degree of personalized development according to their business scenarios.",
         "source_link": "https://qiyukf.com/docs"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -43,6 +43,60 @@
       "examples": {
         "positive": [
           "com.qiyukf.nim.uikit.provider.UnicornProvider"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3261,
+      "type": 0,
+      "name": "libqiyune_audio.so",
+      "mode": "exact",
+      "priority": 3261,
+      "label": "七鱼 SDK",
+      "iconId": "ic_lib_netease",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libqiyune_audio.so.json",
+      "examples": {
+        "positive": [
+          "libqiyune_audio.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3262,
+      "type": 0,
+      "name": "libqiyuhigh_available_android.so",
+      "mode": "exact",
+      "priority": 3262,
+      "label": "七鱼 SDK",
+      "iconId": "ic_lib_netease",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libqiyuhigh_available_android.so.json",
+      "examples": {
+        "positive": [
+          "libqiyuhigh_available_android.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3263,
+      "type": 0,
+      "name": "libqiyutraceroute.so",
+      "mode": "exact",
+      "priority": 3263,
+      "label": "七鱼 SDK",
+      "iconId": "ic_lib_netease",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libqiyutraceroute.so.json",
+      "examples": {
+        "positive": [
+          "libqiyutraceroute.so"
         ],
         "negative": []
       }

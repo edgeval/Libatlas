@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "OpenCV Android 人脸检测示例的 JNI 检测跟踪组件。该名称识别示例原生模块，不表示完整 OpenCV SDK。",
-        "dev_team": "OpenCV",
         "label": "OpenCV Face Detection Sample",
+        "dev_team": "OpenCV",
         "rule_contributors": [
           "jiuri6666"
         ],
+        "description": "OpenCV Android 人脸检测示例的 JNI 检测跟踪组件。该名称识别示例原生模块，不表示完整 OpenCV SDK。",
         "source_link": "https://github.com/opencv/opencv/tree/3.4.13/samples/android/face-detection"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "JNI detection and tracking component from the OpenCV Android face detection sample. This filename identifies the sample module rather than the complete OpenCV SDK.",
-        "dev_team": "OpenCV",
         "label": "OpenCV Face Detection Sample",
+        "dev_team": "OpenCV",
         "rule_contributors": [
           "jiuri6666"
         ],
+        "description": "JNI detection and tracking component from the OpenCV Android face detection sample. This filename identifies the sample module rather than the complete OpenCV SDK.",
         "source_link": "https://github.com/opencv/opencv/tree/3.4.13/samples/android/face-detection"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libdetection_based_tracker.so"
         ],
-        "negative": []
+        "negative": [
+          "libdetection_based_tracker.so.backup",
+          "LIBDETECTION_BASED_TRACKER.SO"
+        ]
       }
     }
   ],

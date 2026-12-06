@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "0F9C3689-9A6D-4351-BEE6-1DE3BA7D5A4C",
-  "iconId": "ic_lib_unifiedpush",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "用于接收 UnifiedPush 通知的 Android 连接库。",
-        "dev_team": "UnifiedPush",
         "label": "UnifiedPush Android Connector",
+        "dev_team": "UnifiedPush",
         "rule_contributors": [
           "Arshirui"
         ],
+        "description": "用于接收 UnifiedPush 通知的 Android 连接库。",
         "source_link": "https://github.com/UnifiedPush/android-connector"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Android connector library for receiving UnifiedPush notifications.",
-        "dev_team": "UnifiedPush",
         "label": "UnifiedPush Android Connector",
+        "dev_team": "UnifiedPush",
         "rule_contributors": [
           "Arshirui"
         ],
+        "description": "Android connector library for receiving UnifiedPush notifications.",
         "source_link": "https://github.com/UnifiedPush/android-connector"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -98,32 +98,35 @@
         "positive": [
           "org.unifiedpush.android.distributor.REGISTER"
         ],
-        "negative": []
+        "negative": [
+          "org.unifiedpush.android.distributor.REGISTER.backup",
+          "org.unifiedpush.android.distributor.register"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "用于向应用分发推送通知的 UnifiedPush Android 协议。",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Distributor",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "用于向应用分发推送通知的 UnifiedPush Android 协议。",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "The UnifiedPush Android protocol for delivering push notifications to applications.",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Distributor",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "The UnifiedPush Android protocol for delivering push notifications to applications.",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -142,32 +145,35 @@
         "positive": [
           "org.unifiedpush.android.distributor.UNREGISTER"
         ],
-        "negative": []
+        "negative": [
+          "org.unifiedpush.android.distributor.UNREGISTER.backup",
+          "org.unifiedpush.android.distributor.unregister"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "用于向应用分发推送通知的 UnifiedPush Android 协议。",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Distributor",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "用于向应用分发推送通知的 UnifiedPush Android 协议。",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "The UnifiedPush Android protocol for delivering push notifications to applications.",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Distributor",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "The UnifiedPush Android protocol for delivering push notifications to applications.",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -186,32 +192,35 @@
         "positive": [
           "org.unifiedpush.android.distributor.MESSAGE_ACK"
         ],
-        "negative": []
+        "negative": [
+          "org.unifiedpush.android.distributor.MESSAGE_ACK.backup",
+          "org.unifiedpush.android.distributor.message_ack"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "用于向应用分发推送通知的 UnifiedPush Android 协议。",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Distributor",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "用于向应用分发推送通知的 UnifiedPush Android 协议。",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "The UnifiedPush Android protocol for delivering push notifications to applications.",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Distributor",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "The UnifiedPush Android protocol for delivering push notifications to applications.",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -230,32 +239,35 @@
         "positive": [
           "org.unifiedpush.android.connector.NEW_ENDPOINT"
         ],
-        "negative": []
+        "negative": [
+          "org.unifiedpush.android.connector.NEW_ENDPOINT.backup",
+          "org.unifiedpush.android.connector.new_endpoint"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -274,32 +286,35 @@
         "positive": [
           "org.unifiedpush.android.connector.REGISTRATION_FAILED"
         ],
-        "negative": []
+        "negative": [
+          "org.unifiedpush.android.connector.REGISTRATION_FAILED.backup",
+          "org.unifiedpush.android.connector.registration_failed"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -318,32 +333,35 @@
         "positive": [
           "org.unifiedpush.android.connector.MESSAGE"
         ],
-        "negative": []
+        "negative": [
+          "org.unifiedpush.android.connector.MESSAGE.backup",
+          "org.unifiedpush.android.connector.message"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -362,32 +380,35 @@
         "positive": [
           "org.unifiedpush.android.connector.UNREGISTERED"
         ],
-        "negative": []
+        "negative": [
+          "org.unifiedpush.android.connector.UNREGISTERED.backup",
+          "org.unifiedpush.android.connector.unregistered"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -406,32 +427,35 @@
         "positive": [
           "org.unifiedpush.android.connector.TEMP_UNAVAILABLE"
         ],
-        "negative": []
+        "negative": [
+          "org.unifiedpush.android.connector.TEMP_UNAVAILABLE.backup",
+          "org.unifiedpush.android.connector.temp_unavailable"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "用于接收 UnifiedPush 通知的 Android 连接协议。",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
-            "dev_team": "UnifiedPush",
             "label": "UnifiedPush Android Connector",
+            "dev_team": "UnifiedPush",
             "rule_contributors": [
               "Arshirui"
             ],
+            "description": "The Android connector protocol for receiving UnifiedPush notifications.",
             "source_link": "https://github.com/UnifiedPush/android-connector"
-          },
-          "locale": "en"
+          }
         }
       ]
     }

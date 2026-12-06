@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "通过用户同意的带宽共享为应用提供收益的 SDK。",
-        "dev_team": "Honeygain",
         "label": "Honeygain",
+        "dev_team": "Honeygain",
         "rule_contributors": [
           "autovalue"
         ],
+        "description": "通过用户同意的带宽共享为应用提供收益的 SDK。",
         "source_link": "https://developers.honeygain.com/docs/integration-guides/android"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "SDK that monetizes applications through user-consented bandwidth sharing.",
-        "dev_team": "Honeygain",
         "label": "Honeygain",
+        "dev_team": "Honeygain",
         "rule_contributors": [
           "autovalue"
         ],
+        "description": "SDK that monetizes applications through user-consented bandwidth sharing.",
         "source_link": "https://developers.honeygain.com/docs/integration-guides/android"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -35,16 +35,19 @@
       "name": "com.honeygain.vobler.lib.longevity.RewardsService",
       "mode": "exact",
       "priority": 3111,
-      "label": "Honeygain",
-      "iconId": null,
       "regexName": null,
       "hasDetail": true,
+      "label": "Honeygain",
+      "iconId": null,
       "legacyPath": "services-libs/com/honeygain/vobler/lib/longevity/RewardsService.json",
       "examples": {
         "positive": [
           "com.honeygain.vobler.lib.longevity.RewardsService"
         ],
-        "negative": []
+        "negative": [
+          "com.honeygain.vobler.lib.longevity.RewardsService.backup",
+          "COM.HONEYGAIN.VOBLER.LIB.LONGEVITY.REWARDSSERVICE"
+        ]
       }
     },
     {
@@ -53,16 +56,19 @@
       "name": "com.honeygain.vobler.lib.ConsentActivity",
       "mode": "exact",
       "priority": 3112,
-      "label": "Honeygain",
-      "iconId": null,
       "regexName": null,
       "hasDetail": true,
+      "label": "Honeygain",
+      "iconId": null,
       "legacyPath": "activities-libs/com/honeygain/vobler/lib/ConsentActivity.json",
       "examples": {
         "positive": [
           "com.honeygain.vobler.lib.ConsentActivity"
         ],
-        "negative": []
+        "negative": [
+          "com.honeygain.vobler.lib.ConsentActivity.backup",
+          "COM.HONEYGAIN.VOBLER.LIB.CONSENTACTIVITY"
+        ]
       }
     },
     {
@@ -71,16 +77,19 @@
       "name": "com.honeygain.vobler.lib.BootReceiver",
       "mode": "exact",
       "priority": 3113,
-      "label": "Honeygain",
-      "iconId": null,
       "regexName": null,
       "hasDetail": true,
+      "label": "Honeygain",
+      "iconId": null,
       "legacyPath": "receivers-libs/com/honeygain/vobler/lib/BootReceiver.json",
       "examples": {
         "positive": [
           "com.honeygain.vobler.lib.BootReceiver"
         ],
-        "negative": []
+        "negative": [
+          "com.honeygain.vobler.lib.BootReceiver.backup",
+          "COM.HONEYGAIN.VOBLER.LIB.BOOTRECEIVER"
+        ]
       }
     }
   ],

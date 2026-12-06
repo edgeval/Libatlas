@@ -4,10 +4,10 @@
   "iconId": "ic_lib_bytedance",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "穿山甲是巨量引擎旗下全球应用变现与增长平台，合作优质媒体超 30,000 家，日请求突破 607 亿，日均展示达 100 亿，覆盖 7 亿日活用户，为全球应用和广告主提供高效的用户增长和变现解决方案。",
-        "dev_team": "ByteDance",
         "label": "Pangle SDK",
+        "dev_team": "ByteDance",
         "rule_contributors": [
           "Absinthe",
           "HenryWu01",
@@ -16,15 +16,15 @@
           "yfdyh000",
           "crrashh1542"
         ],
+        "description": "穿山甲是巨量引擎旗下全球应用变现与增长平台，合作优质媒体超 30,000 家，日请求突破 607 亿，日均展示达 100 亿，覆盖 7 亿日活用户，为全球应用和广告主提供高效的用户增长和变现解决方案。",
         "source_link": "https://www.csjplatform.com/"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Pangolin is a global application monetization and growth platform under ByteDance, cooperating with over 30,000 quality media, with daily requests exceeding 60.7 billion, daily displays reaching 10 billion, covering 700 million daily active users, providing efficient user growth and monetization solutions for global applications and advertisers.",
-        "dev_team": "ByteDance",
         "label": "Pangle SDK",
+        "dev_team": "ByteDance",
         "rule_contributors": [
           "Absinthe",
           "HenryWu01",
@@ -33,9 +33,9 @@
           "yfdyh000",
           "crrashh1542"
         ],
+        "description": "Pangolin is a global application monetization and growth platform under ByteDance, cooperating with over 30,000 quality media, with daily requests exceeding 60.7 billion, daily displays reaching 10 billion, covering 700 million daily active users, providing efficient user growth and monetization solutions for global applications and advertisers.",
         "source_link": "https://www.csjplatform.com/"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -757,6 +757,78 @@
       "examples": {
         "positive": [
           "libPglbizssdk_ml.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3227,
+      "type": 0,
+      "name": "libbuffer_pgl.so",
+      "mode": "exact",
+      "priority": 3227,
+      "label": "Pangle SDK",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbuffer_pgl.so.json",
+      "examples": {
+        "positive": [
+          "libbuffer_pgl.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3228,
+      "type": 0,
+      "name": "libfile_lock_pgl.so",
+      "mode": "exact",
+      "priority": 3228,
+      "label": "Pangle SDK",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libfile_lock_pgl.so.json",
+      "examples": {
+        "positive": [
+          "libfile_lock_pgl.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3229,
+      "type": 0,
+      "name": "libpglarmor.so",
+      "mode": "exact",
+      "priority": 3229,
+      "label": "Pangle SDK",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libpglarmor.so.json",
+      "examples": {
+        "positive": [
+          "libpglarmor.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3230,
+      "type": 0,
+      "name": "libtt_ugen_layout.so",
+      "mode": "exact",
+      "priority": 3230,
+      "label": "Pangle SDK",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libtt_ugen_layout.so.json",
+      "examples": {
+        "positive": [
+          "libtt_ugen_layout.so"
         ],
         "negative": []
       }

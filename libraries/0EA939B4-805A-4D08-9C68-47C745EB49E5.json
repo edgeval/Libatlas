@@ -4,28 +4,28 @@
   "iconId": "ic_lib_jetpack",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "让库能够提前预填充要由 ART 读取的编译轨迹。",
-        "dev_team": "Google",
         "label": "Jetpack ProfileInstaller",
+        "dev_team": "Google",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "让库能够提前预填充要由 ART 读取的编译轨迹。",
         "source_link": "https://developer.android.com/jetpack/androidx/releases/profileinstaller"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Allow the library to pre-fill compilation traces to be read by ART.",
-        "dev_team": "Google",
         "label": "Jetpack ProfileInstaller",
+        "dev_team": "Google",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "Allow the library to pre-fill compilation traces to be read by ART.",
         "source_link": "https://developer.android.com/jetpack/androidx/releases/profileinstaller"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -117,6 +117,27 @@
           "androidx.profileinstaller.action.SKIP_FILE"
         ],
         "negative": []
+      }
+    },
+    {
+      "id": 3282,
+      "type": 5,
+      "name": "androidx\\.profileinstaller(?:\\..+)?",
+      "mode": "regex",
+      "priority": 3282,
+      "label": "Jetpack ProfileInstaller",
+      "iconId": "ic_lib_jetpack",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": null,
+      "examples": {
+        "positive": [
+          "androidx.profileinstaller",
+          "androidx.profileinstaller.ProfileInstaller"
+        ],
+        "negative": [
+          "androidx.profileinstallerextra"
+        ]
       }
     }
   ],

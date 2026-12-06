@@ -4,32 +4,32 @@
   "iconId": "ic_lib_android",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Pdfium Android 绑定。",
-        "dev_team": "Google",
         "label": "Pdfium",
+        "dev_team": "Google",
         "rule_contributors": [
           "yfdyh000",
           "ArthurCyy",
           "IsHacker003"
         ],
+        "description": "Pdfium Android 绑定。",
         "source_link": "https://android.googlesource.com/platform/external/pdfium/"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Pdfium Android binding.",
-        "dev_team": "Google",
         "label": "Pdfium",
+        "dev_team": "Google",
         "rule_contributors": [
           "yfdyh000",
           "ArthurCyy",
           "IsHacker003"
         ],
+        "description": "Pdfium Android binding.",
         "source_link": "https://android.googlesource.com/platform/external/pdfium/"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -137,6 +137,42 @@
       "examples": {
         "positive": [
           "libpdfiumandroid.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3177,
+      "type": 0,
+      "name": "libpdfium.so",
+      "mode": "exact",
+      "priority": 3177,
+      "label": "Pdfium",
+      "iconId": "ic_lib_android",
+      "regexName": "libatlas-3177",
+      "hasDetail": true,
+      "legacyPath": "native-libs/regex/libatlas-3177.json",
+      "examples": {
+        "positive": [
+          "libpdfium.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3178,
+      "type": 0,
+      "name": "libpdfiumjni.so",
+      "mode": "exact",
+      "priority": 3178,
+      "label": "Pdfium",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libpdfiumjni.so.json",
+      "examples": {
+        "positive": [
+          "libpdfiumjni.so"
         ],
         "negative": []
       }

@@ -4,30 +4,30 @@
   "iconId": "ic_lib_sentry",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Sentry 是一个实时事件日志记录和聚合平台，它专门用于监视错误和提取执行适当的事后操作所需的所有信息。",
-        "dev_team": "Sentry",
         "label": "Sentry",
+        "dev_team": "Sentry",
         "rule_contributors": [
           "Absinthe",
           "WOLFRAZOR"
         ],
+        "description": "Sentry 是一个实时事件日志记录和聚合平台，它专门用于监视错误和提取执行适当的事后操作所需的所有信息。",
         "source_link": "https://sentry.io/for/android/"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Sentry is a real-time event logging and aggregation platform specifically designed for monitoring errors and extracting all the information needed for appropriate post-mortem actions.",
-        "dev_team": "Sentry",
         "label": "Sentry",
+        "dev_team": "Sentry",
         "rule_contributors": [
           "Absinthe",
           "WOLFRAZOR"
         ],
+        "description": "Sentry is a real-time event logging and aggregation platform specifically designed for monitoring errors and extracting all the information needed for appropriate post-mortem actions.",
         "source_link": "https://sentry.io/for/android/"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -207,6 +207,24 @@
       "examples": {
         "positive": [
           "libsentry-fd-monitor.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3226,
+      "type": 4,
+      "name": "io.sentry.ndk.SentryNdkPreloadProvider",
+      "mode": "exact",
+      "priority": 3226,
+      "label": "Sentry",
+      "iconId": "ic_lib_sentry",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "providers-libs/io.sentry.ndk.SentryNdkPreloadProvider.json",
+      "examples": {
+        "positive": [
+          "io.sentry.ndk.SentryNdkPreloadProvider"
         ],
         "negative": []
       }

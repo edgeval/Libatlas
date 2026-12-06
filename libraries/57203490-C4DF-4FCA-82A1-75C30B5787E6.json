@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "57203490-C4DF-4FCA-82A1-75C30B5787E6",
-  "iconId": "ic_lib_servo",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Servo 浏览器引擎的 ServoShell Android 原生库。",
-        "dev_team": "Servo",
         "label": "ServoShell",
+        "dev_team": "Servo",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "Servo 浏览器引擎的 ServoShell Android 原生库。",
         "source_link": "https://github.com/servo/servo"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Android native library for ServoShell, the browser shell built on the Servo engine.",
-        "dev_team": "Servo",
         "label": "ServoShell",
+        "dev_team": "Servo",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "Android native library for ServoShell, the browser shell built on the Servo engine.",
         "source_link": "https://github.com/servo/servo"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libservoshell.so"
         ],
-        "negative": []
+        "negative": [
+          "libservoshell.so.backup",
+          "LIBSERVOSHELL.SO"
+        ]
       }
     }
   ],

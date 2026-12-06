@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "2CB19619-6E48-4F46-A1A4-AF8D7347E056",
-  "iconId": "ic_lib_mapbox",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Mapbox SDK 使用的共享基础组件。",
-        "dev_team": "Mapbox",
         "label": "Mapbox Common",
+        "dev_team": "Mapbox",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "Mapbox SDK 使用的共享基础组件。",
         "source_link": "https://docs.mapbox.com/android/maps/api/11.2.2/mapbox-maps-android/com.mapbox.common/"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Shared foundational components used by Mapbox SDKs.",
-        "dev_team": "Mapbox",
         "label": "Mapbox Common",
+        "dev_team": "Mapbox",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "Shared foundational components used by Mapbox SDKs.",
         "source_link": "https://docs.mapbox.com/android/maps/api/11.2.2/mapbox-maps-android/com.mapbox.common/"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

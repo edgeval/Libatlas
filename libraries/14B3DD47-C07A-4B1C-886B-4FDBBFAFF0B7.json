@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "通过用户同意的带宽共享为应用提供收益的 SDK。",
-        "dev_team": "Cash Raven",
         "label": "Cash Raven",
+        "dev_team": "Cash Raven",
         "rule_contributors": [
           "autovalue"
         ],
+        "description": "通过用户同意的带宽共享为应用提供收益的 SDK。",
         "source_link": "https://cashraven.io/docs"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "SDK that monetizes applications through user-consented bandwidth sharing.",
-        "dev_team": "Cash Raven",
         "label": "Cash Raven",
+        "dev_team": "Cash Raven",
         "rule_contributors": [
           "autovalue"
         ],
+        "description": "SDK that monetizes applications through user-consented bandwidth sharing.",
         "source_link": "https://cashraven.io/docs"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -35,16 +35,19 @@
       "name": "io.cashraven.sdk.ForegroundService",
       "mode": "exact",
       "priority": 3109,
-      "label": "Cash Raven",
-      "iconId": null,
       "regexName": null,
       "hasDetail": true,
+      "label": "Cash Raven",
+      "iconId": null,
       "legacyPath": "services-libs/io/cashraven/sdk/ForegroundService.json",
       "examples": {
         "positive": [
           "io.cashraven.sdk.ForegroundService"
         ],
-        "negative": []
+        "negative": [
+          "io.cashraven.sdk.ForegroundService.backup",
+          "IO.CASHRAVEN.SDK.FOREGROUNDSERVICE"
+        ]
       }
     },
     {
@@ -53,16 +56,19 @@
       "name": "io.cashraven.sdk.BootCompletedReceiver",
       "mode": "exact",
       "priority": 3110,
-      "label": "Cash Raven",
-      "iconId": null,
       "regexName": null,
       "hasDetail": true,
+      "label": "Cash Raven",
+      "iconId": null,
       "legacyPath": "receivers-libs/io/cashraven/sdk/BootCompletedReceiver.json",
       "examples": {
         "positive": [
           "io.cashraven.sdk.BootCompletedReceiver"
         ],
-        "negative": []
+        "negative": [
+          "io.cashraven.sdk.BootCompletedReceiver.backup",
+          "IO.CASHRAVEN.SDK.BOOTCOMPLETEDRECEIVER"
+        ]
       }
     }
   ],

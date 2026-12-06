@@ -4,28 +4,28 @@
   "iconId": "ic_lib_litert",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "基于 LiteRT 的语言模型端侧推理运行时。",
-        "dev_team": "Google",
         "label": "LiteRT-LM",
+        "dev_team": "Google",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "基于 LiteRT 的语言模型端侧推理运行时。",
         "source_link": "https://github.com/google-ai-edge/LiteRT-LM"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "On-device language model inference runtime built on LiteRT.",
-        "dev_team": "Google",
         "label": "LiteRT-LM",
+        "dev_team": "Google",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "On-device language model inference runtime built on LiteRT.",
         "source_link": "https://github.com/google-ai-edge/LiteRT-LM"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -62,34 +62,37 @@
         "positive": [
           "libLiteRtTopKOpenClSampler.so"
         ],
-        "negative": []
+        "negative": [
+          "libLiteRtTopKOpenClSampler.so.backup",
+          "libLiteRtTopKOpenClSamplerReal.so"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "基于 LiteRT 的语言模型端侧推理运行时。",
-            "dev_team": "Google",
             "label": "LiteRT-LM",
+            "dev_team": "Google",
             "rule_contributors": [
               "sebastien46",
               "crrashh1542"
             ],
+            "description": "基于 LiteRT 的语言模型端侧推理运行时。",
             "source_link": "https://github.com/google-ai-edge/LiteRT-LM"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "On-device language model inference runtime built on LiteRT.",
-            "dev_team": "Google",
             "label": "LiteRT-LM",
+            "dev_team": "Google",
             "rule_contributors": [
               "sebastien46",
               "crrashh1542"
             ],
+            "description": "On-device language model inference runtime built on LiteRT.",
             "source_link": "https://github.com/google-ai-edge/LiteRT-LM"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -108,34 +111,37 @@
         "positive": [
           "libLiteRtTopKOpenClSamplerReal.so"
         ],
-        "negative": []
+        "negative": [
+          "libLiteRtTopKOpenClSamplerReal.so.backup",
+          "LIBLITERTTOPKOPENCLSAMPLERREAL.SO"
+        ]
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "基于 LiteRT 的语言模型端侧推理运行时。",
-            "dev_team": "Google",
             "label": "LiteRT-LM",
+            "dev_team": "Google",
             "rule_contributors": [
               "sebastien46",
               "crrashh1542"
             ],
+            "description": "基于 LiteRT 的语言模型端侧推理运行时。",
             "source_link": "https://github.com/google-ai-edge/LiteRT-LM"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "On-device language model inference runtime built on LiteRT.",
-            "dev_team": "Google",
             "label": "LiteRT-LM",
+            "dev_team": "Google",
             "rule_contributors": [
               "sebastien46",
               "crrashh1542"
             ],
+            "description": "On-device language model inference runtime built on LiteRT.",
             "source_link": "https://github.com/google-ai-edge/LiteRT-LM"
-          },
-          "locale": "en"
+          }
         }
       ]
     }

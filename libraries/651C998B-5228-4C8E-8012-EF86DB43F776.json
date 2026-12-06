@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "651C998B-5228-4C8E-8012-EF86DB43F776",
-  "iconId": "ic_lib_sk",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "演示 Android APK 签名校验移除原理及其对抗方式的开源项目。",
-        "dev_team": "L-JINBIN",
         "label": "SignatureKillerEx",
+        "dev_team": "L-JINBIN",
         "rule_contributors": [
           "binx6"
         ],
+        "description": "演示 Android APK 签名校验移除原理及其对抗方式的开源项目。",
         "source_link": "https://github.com/L-JINBIN/ApkSignatureKillerEx"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Open-source project demonstrating the removal of Android APK signature checks and a countermeasure.",
-        "dev_team": "L-JINBIN",
         "label": "SignatureKillerEx",
+        "dev_team": "L-JINBIN",
         "rule_contributors": [
           "binx6"
         ],
+        "description": "Open-source project demonstrating the removal of Android APK signature checks and a countermeasure.",
         "source_link": "https://github.com/L-JINBIN/ApkSignatureKillerEx"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

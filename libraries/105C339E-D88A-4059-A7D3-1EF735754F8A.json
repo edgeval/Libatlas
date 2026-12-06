@@ -4,28 +4,28 @@
   "iconId": "ic_lib_chromium",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Cronet 是 Chromium 网络堆栈，可作为库提供给 Android 应用。Cronet 利用多种技术来减少延迟并提高应用正常运行所需的网络请求吞吐量。",
-        "dev_team": "Chromium",
         "label": "Cronet",
+        "dev_team": "Chromium",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "Cronet 是 Chromium 网络堆栈，可作为库提供给 Android 应用。Cronet 利用多种技术来减少延迟并提高应用正常运行所需的网络请求吞吐量。",
         "source_link": "https://developer.android.google.cn/guide/topics/connectivity/cronet/"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Cronet is the Chromium network stack provided as a library for Android applications. Cronet utilizes multiple technologies to reduce latency and improve the throughput of network requests necessary for the normal operation of applications.",
-        "dev_team": "Chromium",
         "label": "Cronet",
+        "dev_team": "Chromium",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "Cronet is the Chromium network stack provided as a library for Android applications. Cronet utilizes multiple technologies to reduce latency and improve the throughput of network requests necessary for the normal operation of applications.",
         "source_link": "https://developer.android.google.cn/guide/topics/connectivity/cronet/"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -77,6 +77,24 @@
       "examples": {
         "positive": [
           "android.net.http.MetaDataHolder"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3266,
+      "type": 0,
+      "name": "libcronet.so",
+      "mode": "exact",
+      "priority": 3266,
+      "label": "Cronet",
+      "iconId": "ic_lib_chromium",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libcronet.so.json",
+      "examples": {
+        "positive": [
+          "libcronet.so"
         ],
         "negative": []
       }

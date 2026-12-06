@@ -4,30 +4,30 @@
   "iconId": "ic_lib_unity",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Unity 是一款由 Unity Technologies 所研发的跨平台2D / 3D 游戏引擎，可用于开发 Windows、MacOS 及 Linux 平台的单机游戏，PlayStation、XBox、Wii、3DS 和 任天堂Switch 等游戏主机平台的视频游戏，以及 iOS、Android 等移动设备的游戏。",
-        "dev_team": "Unity Technologies",
         "label": "Unity",
+        "dev_team": "Unity Technologies",
         "rule_contributors": [
           "Absinthe",
           "enKl03B"
         ],
+        "description": "Unity 是一款由 Unity Technologies 所研发的跨平台2D / 3D 游戏引擎，可用于开发 Windows、MacOS 及 Linux 平台的单机游戏，PlayStation、XBox、Wii、3DS 和 任天堂Switch 等游戏主机平台的视频游戏，以及 iOS、Android 等移动设备的游戏。",
         "source_link": "https://docs.unity3d.com/Manual/index.html/"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Unity is a cross-platform 2D/3D game engine developed by Unity Technologies, used for developing standalone games for Windows, macOS, and Linux platforms, video games for game consoles such as PlayStation, Xbox, Wii, 3DS, and Nintendo Switch, as well as games for mobile devices such as iOS and Android.",
-        "dev_team": "Unity Technologies",
         "label": "Unity",
+        "dev_team": "Unity Technologies",
         "rule_contributors": [
           "Absinthe",
           "enKl03B"
         ],
+        "description": "Unity is a cross-platform 2D/3D game engine developed by Unity Technologies, used for developing standalone games for Windows, macOS, and Linux platforms, video games for game consoles such as PlayStation, Xbox, Wii, 3DS, and Nintendo Switch, as well as games for mobile devices such as iOS and Android.",
         "source_link": "https://docs.unity3d.com/Manual/index.html/"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -104,30 +104,30 @@
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "Unity 是一款由 Unity Technologies 所研发的跨平台2D / 3D 游戏引擎，可用于开发 Windows、MacOS 及 Linux 平台的单机游戏，PlayStation、XBox、Wii、3DS 和 任天堂Switch 等游戏主机平台的视频游戏，以及 iOS、Android 等移动设备的游戏。",
-            "dev_team": "Unity Technologies",
             "label": "Unity",
+            "dev_team": "Unity Technologies",
             "rule_contributors": [
               "Absinthe",
               "enKl03B"
             ],
+            "description": "Unity 是一款由 Unity Technologies 所研发的跨平台2D / 3D 游戏引擎，可用于开发 Windows、MacOS 及 Linux 平台的单机游戏，PlayStation、XBox、Wii、3DS 和 任天堂Switch 等游戏主机平台的视频游戏，以及 iOS、Android 等移动设备的游戏。",
             "source_link": "https://docs.unity3d.com/Manual/index.html"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "Unity is a cross-platform 2D/3D game engine developed by Unity Technologies, used for developing standalone games for Windows, macOS, and Linux platforms, video games for game consoles such as PlayStation, Xbox, Wii, 3DS, and Nintendo Switch, as well as games for mobile devices such as iOS and Android.",
-            "dev_team": "Unity Technologies",
             "label": "Unity",
+            "dev_team": "Unity Technologies",
             "rule_contributors": [
               "Absinthe",
               "enKl03B"
             ],
+            "description": "Unity is a cross-platform 2D/3D game engine developed by Unity Technologies, used for developing standalone games for Windows, macOS, and Linux platforms, video games for game consoles such as PlayStation, Xbox, Wii, 3DS, and Nintendo Switch, as well as games for mobile devices such as iOS and Android.",
             "source_link": "https://docs.unity3d.com/Manual/index.html"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -150,28 +150,28 @@
       },
       "detailData": [
         {
+          "locale": "zh-Hans",
           "data": {
-            "description": "Unity 游戏使用 Il2Cpp 后端时产生的游戏代码。",
-            "dev_team": "Unity Technologies",
             "label": "Unity",
+            "dev_team": "Unity Technologies",
             "rule_contributors": [
               "kotori2"
             ],
+            "description": "Unity 游戏使用 Il2Cpp 后端时产生的游戏代码。",
             "source_link": "https://docs.unity3d.com/Manual/IL2CPP.html"
-          },
-          "locale": "zh-Hans"
+          }
         },
         {
+          "locale": "en",
           "data": {
-            "description": "Unity is a cross-platform 2D/3D game engine developed by Unity Technologies, used for developing standalone games for Windows, macOS, and Linux platforms, video games for game consoles such as PlayStation, Xbox, Wii, 3DS, and Nintendo Switch, as well as games for mobile devices such as iOS and Android.",
-            "dev_team": "Unity Technologies",
             "label": "Unity",
+            "dev_team": "Unity Technologies",
             "rule_contributors": [
               "kotori2"
             ],
+            "description": "Unity is a cross-platform 2D/3D game engine developed by Unity Technologies, used for developing standalone games for Windows, macOS, and Linux platforms, video games for game consoles such as PlayStation, Xbox, Wii, 3DS, and Nintendo Switch, as well as games for mobile devices such as iOS and Android.",
             "source_link": "https://docs.unity3d.com/Manual/IL2CPP.html"
-          },
-          "locale": "en"
+          }
         }
       ]
     },
@@ -191,6 +191,27 @@
           "libUnityPlugin.so"
         ],
         "negative": []
+      }
+    },
+    {
+      "id": 3291,
+      "type": 5,
+      "name": "com\\.unity3d\\.player(?:\\..+)?",
+      "mode": "regex",
+      "priority": 3291,
+      "label": "Unity",
+      "iconId": "ic_lib_unity",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": null,
+      "examples": {
+        "positive": [
+          "com.unity3d.player",
+          "com.unity3d.player.UnityPlayerActivity"
+        ],
+        "negative": [
+          "com.unity3d.playerextra"
+        ]
       }
     }
   ],

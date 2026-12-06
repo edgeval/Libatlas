@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "FairGuard 是面向游戏的安全保护方案，提供原生代码加固和反外挂功能。官方 Android 加固工具包含 libFairGuard.so 文件名的处理逻辑。",
-        "dev_team": "杭州法嘉德科技有限公司",
         "label": "FairGuard",
+        "dev_team": "杭州法嘉德科技有限公司",
         "rule_contributors": [
           "CPositionTour"
         ],
+        "description": "FairGuard 是面向游戏的安全保护方案，提供原生代码加固和反外挂功能。官方 Android 加固工具包含 libFairGuard.so 文件名的处理逻辑。",
         "source_link": "https://www.fair-guard.com/help/89.html"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "FairGuard provides native code protection and anti-cheat features for games. Its official Android protection tool handles the libFairGuard.so filename.",
-        "dev_team": "杭州法嘉德科技有限公司",
         "label": "FairGuard",
+        "dev_team": "杭州法嘉德科技有限公司",
         "rule_contributors": [
           "CPositionTour"
         ],
+        "description": "FairGuard provides native code protection and anti-cheat features for games. Its official Android protection tool handles the libFairGuard.so filename.",
         "source_link": "https://www.fair-guard.com/help/89.html"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libFairGuard.so"
         ],
-        "negative": []
+        "negative": [
+          "libFairGuard.so.backup",
+          "LIBFAIRGUARD.SO"
+        ]
       }
     }
   ],

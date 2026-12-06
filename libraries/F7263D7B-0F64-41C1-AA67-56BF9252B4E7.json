@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "F7263D7B-0F64-41C1-AA67-56BF9252B4E7",
-  "iconId": "ic_lib_google_ad_manager",
+  "iconId": "ic_lib_google",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "Google 移动广告的新一代 Android SDK。",
-        "dev_team": "Google",
         "label": "Google Mobile Ads Next-Gen SDK",
+        "dev_team": "Google",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "Google 移动广告的新一代 Android SDK。",
         "source_link": "https://developers.google.com/ad-manager/mobile-ads-sdk/android/next-gen/quick-start"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Next-generation Android SDK for Google mobile ads.",
-        "dev_team": "Google",
         "label": "Google Mobile Ads Next-Gen SDK",
+        "dev_team": "Google",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "Next-generation Android SDK for Google mobile ads.",
         "source_link": "https://developers.google.com/ad-manager/mobile-ads-sdk/android/next-gen/quick-start"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

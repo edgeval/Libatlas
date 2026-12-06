@@ -4,28 +4,28 @@
   "iconId": "ic_lib_mediatek",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "联发科技天玑提供的游戏插帧 SDK，通过生成中间帧提高游戏画面的显示帧率，提升流畅度并降低功耗。",
-        "dev_team": "MediaTek",
         "label": "天玑倍帧 SDK",
+        "dev_team": "MediaTek",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "联发科技天玑提供的游戏插帧 SDK，通过生成中间帧提高游戏画面的显示帧率，提升流畅度并降低功耗。",
         "source_link": "https://developer.mediatek.com/MFRC"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "A game frame interpolation SDK from MediaTek Dimensity that generates intermediate frames to increase the displayed frame rate, improve smoothness, and reduce power consumption.",
-        "dev_team": "MediaTek",
         "label": "MediaTek Dimensity Frame Rate Converter SDK",
+        "dev_team": "MediaTek",
         "rule_contributors": [
           "crrashh1542"
         ],
+        "description": "A game frame interpolation SDK from MediaTek Dimensity that generates intermediate frames to increase the displayed frame rate, improve smoothness, and reduce power consumption.",
         "source_link": "https://developer.mediatek.com/MFRC"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libMFRC_SDK.so"
         ],
-        "negative": []
+        "negative": [
+          "libMFRC_SDK.so.other",
+          "libmfrc_sdk.so"
+        ]
       }
     },
     {
@@ -62,7 +65,10 @@
         "positive": [
           "libMFRCConfig.so"
         ],
-        "negative": []
+        "negative": [
+          "libMFRCConfig.so.other",
+          "libmfrcconfig.so"
+        ]
       }
     },
     {
@@ -80,7 +86,10 @@
         "positive": [
           "libMFRCLayer_eco.so"
         ],
-        "negative": []
+        "negative": [
+          "libMFRCLayer_eco.so.other",
+          "libmfrclayer_eco.so"
+        ]
       }
     },
     {
@@ -98,7 +107,10 @@
         "positive": [
           "libVkLayer_mfrc.so"
         ],
-        "negative": []
+        "negative": [
+          "libVkLayer_mfrc.so.other",
+          "libvklayer_mfrc.so"
+        ]
       }
     }
   ],

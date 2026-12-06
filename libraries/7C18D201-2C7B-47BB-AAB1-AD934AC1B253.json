@@ -4,28 +4,28 @@
   "iconId": "ic_lib_jetpack",
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "将跟踪事件写入系统跟踪缓冲区。",
-        "dev_team": "Google",
         "label": "Jetpack Tracing",
+        "dev_team": "Google",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "将跟踪事件写入系统跟踪缓冲区。",
         "source_link": "https://developer.android.com/jetpack/androidx/releases/tracing"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Write tracking events to the system trace buffer.",
-        "dev_team": "Google",
         "label": "Jetpack Tracing",
+        "dev_team": "Google",
         "rule_contributors": [
           "Absinthe"
         ],
+        "description": "Write tracking events to the system trace buffer.",
         "source_link": "https://developer.android.com/jetpack/androidx/releases/tracing"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -63,6 +63,27 @@
           "androidx.tracing.perfetto.StartupTracingConfigStoreIsEnabledGate"
         ],
         "negative": []
+      }
+    },
+    {
+      "id": 3287,
+      "type": 5,
+      "name": "androidx\\.tracing(?:\\..+)?",
+      "mode": "regex",
+      "priority": 3287,
+      "label": "Jetpack Tracing",
+      "iconId": "ic_lib_jetpack",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": null,
+      "examples": {
+        "positive": [
+          "androidx.tracing",
+          "androidx.tracing.Trace"
+        ],
+        "negative": [
+          "androidx.tracingextra"
+        ]
       }
     }
   ],

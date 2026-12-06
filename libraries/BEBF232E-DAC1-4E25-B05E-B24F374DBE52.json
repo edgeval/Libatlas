@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "面向机器学习的跨平台张量计算库，提供 CPU 和 Vulkan 等计算后端。",
-        "dev_team": "ggml-org",
         "label": "GGML",
+        "dev_team": "ggml-org",
         "rule_contributors": [
           "Straosp"
         ],
+        "description": "面向机器学习的跨平台张量计算库，提供 CPU 和 Vulkan 等计算后端。",
         "source_link": "https://github.com/ggml-org/ggml"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Cross-platform tensor computation library for machine learning with CPU and Vulkan backends.",
-        "dev_team": "ggml-org",
         "label": "GGML",
+        "dev_team": "ggml-org",
         "rule_contributors": [
           "Straosp"
         ],
+        "description": "Cross-platform tensor computation library for machine learning with CPU and Vulkan backends.",
         "source_link": "https://github.com/ggml-org/ggml"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libggml.so"
         ],
-        "negative": []
+        "negative": [
+          "libggml.so.backup",
+          "LIBGGML.SO"
+        ]
       }
     },
     {
@@ -62,7 +65,10 @@
         "positive": [
           "libggml-base.so"
         ],
-        "negative": []
+        "negative": [
+          "libggml-base.so.backup",
+          "LIBGGML-BASE.SO"
+        ]
       }
     },
     {
@@ -80,7 +86,10 @@
         "positive": [
           "libggml-cpu.so"
         ],
-        "negative": []
+        "negative": [
+          "libggml-cpu.so.backup",
+          "LIBGGML-CPU.SO"
+        ]
       }
     },
     {
@@ -98,7 +107,10 @@
         "positive": [
           "libggml-vulkan.so"
         ],
-        "negative": []
+        "negative": [
+          "libggml-vulkan.so.backup",
+          "LIBGGML-VULKAN.SO"
+        ]
       }
     }
   ],

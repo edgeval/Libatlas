@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "面向电子墨水阅读设备及兼容固件的设备桥接层，Android 绑定通过 UniFFI 调用 Rust 原生库，提供设备发现、文件传输和设备文件管理等能力。",
-        "dev_team": "Coldin04",
         "label": "InkReaderLink",
+        "dev_team": "Coldin04",
         "rule_contributors": [
           "Coldin04"
         ],
+        "description": "面向电子墨水阅读设备及兼容固件的设备桥接层，Android 绑定通过 UniFFI 调用 Rust 原生库，提供设备发现、文件传输和设备文件管理等能力。",
         "source_link": "https://github.com/Coldin04/InkReaderLink"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "A device bridge for e-ink readers and compatible firmware. Android bindings use UniFFI to call a Rust native library for device discovery, file transfer, and file management.",
-        "dev_team": "Coldin04",
         "label": "InkReaderLink",
+        "dev_team": "Coldin04",
         "rule_contributors": [
           "Coldin04"
         ],
+        "description": "A device bridge for e-ink readers and compatible firmware. Android bindings use UniFFI to call a Rust native library for device discovery, file transfer, and file management.",
         "source_link": "https://github.com/Coldin04/InkReaderLink"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "libcold04_inkreaderlink.so"
         ],
-        "negative": []
+        "negative": [
+          "libcold04_inkreaderlink.so.backup",
+          "LIBCOLD04_INKREADERLINK.SO"
+        ]
       }
     }
   ],

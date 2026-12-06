@@ -1,31 +1,31 @@
 {
   "schemaVersion": 5,
   "uuid": "81351387-377D-400F-A7DD-5629848DB779",
-  "iconId": "ic_lib_datadome",
+  "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "为 Android 应用提供请求保护与验证挑战的 SDK。",
-        "dev_team": "DataDome",
         "label": "DataDome",
+        "dev_team": "DataDome",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "为 Android 应用提供请求保护与验证挑战的 SDK。",
         "source_link": "https://docs.datadome.co/docs/sdk-android"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "Request protection and verification challenges for Android applications.",
-        "dev_team": "DataDome",
         "label": "DataDome",
+        "dev_team": "DataDome",
         "rule_contributors": [
           "sebastien46"
         ],
+        "description": "Request protection and verification challenges for Android applications.",
         "source_link": "https://docs.datadome.co/docs/sdk-android"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [

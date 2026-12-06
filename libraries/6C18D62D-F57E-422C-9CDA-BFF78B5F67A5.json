@@ -4,28 +4,28 @@
   "iconId": null,
   "data": [
     {
+      "locale": "zh-Hans",
       "data": {
-        "description": "JC Player 是用于 Android 音频播放的 Java 库，提供播放服务与通知控制组件。",
-        "dev_team": "Jean Sanchez",
         "label": "JC Player",
+        "dev_team": "Jean Sanchez",
         "rule_contributors": [
           "ASimpUsr"
         ],
+        "description": "JC Player 是用于 Android 音频播放的 Java 库，提供播放服务与通知控制组件。",
         "source_link": "https://github.com/jeancsanchez/JcPlayer"
-      },
-      "locale": "zh-Hans"
+      }
     },
     {
+      "locale": "en",
       "data": {
-        "description": "JC Player is a Java audio player library for Android with playback service and notification control components.",
-        "dev_team": "Jean Sanchez",
         "label": "JC Player",
+        "dev_team": "Jean Sanchez",
         "rule_contributors": [
           "ASimpUsr"
         ],
+        "description": "JC Player is a Java audio player library for Android with playback service and notification control components.",
         "source_link": "https://github.com/jeancsanchez/JcPlayer"
-      },
-      "locale": "en"
+      }
     }
   ],
   "matchers": [
@@ -44,7 +44,10 @@
         "positive": [
           "com.example.jean.jcplayer.service.JcPlayerService"
         ],
-        "negative": []
+        "negative": [
+          "com.example.jean.jcplayer.service.JcPlayerService.backup",
+          "COM.EXAMPLE.JEAN.JCPLAYER.SERVICE.JCPLAYERSERVICE"
+        ]
       }
     },
     {
@@ -62,7 +65,10 @@
         "positive": [
           "com.example.jean.jcplayer.service.notification.JcPlayerNotificationReceiver"
         ],
-        "negative": []
+        "negative": [
+          "com.example.jean.jcplayer.service.notification.JcPlayerNotificationReceiver.backup",
+          "COM.EXAMPLE.JEAN.JCPLAYER.SERVICE.NOTIFICATION.JCPLAYERNOTIFICATIONRECEIVER"
+        ]
       }
     },
     {
@@ -80,7 +86,10 @@
         "positive": [
           "libjcplayer.so"
         ],
-        "negative": []
+        "negative": [
+          "libjcplayer.so.backup",
+          "LIBJCPLAYER.SO"
+        ]
       }
     }
   ],
