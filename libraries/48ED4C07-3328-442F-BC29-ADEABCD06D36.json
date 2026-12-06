@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 5,
+  "uuid": "48ED4C07-3328-442F-BC29-ADEABCD06D36",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "可集成到 Android 和 iOS 应用中的跨平台图像转码库，为移动平台提供高效的图像操作。",
+        "dev_team": "Facebook",
+        "label": "Spectrum",
+        "rule_contributors": [
+          "crrashh1542"
+        ],
+        "source_link": "https://github.com/facebookincubator/spectrum"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "A cross-platform image transcoding library for efficient image operations in Android and iOS applications.",
+        "dev_team": "Facebook",
+        "label": "Spectrum",
+        "rule_contributors": [
+          "crrashh1542"
+        ],
+        "source_link": "https://github.com/facebookincubator/spectrum"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 3123,
+      "type": 0,
+      "name": "libspectrum.so",
+      "mode": "exact",
+      "priority": 3123,
+      "label": "Spectrum",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspectrum.so.json",
+      "examples": {
+        "positive": [
+          "libspectrum.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3124,
+      "type": 0,
+      "name": "libspectrumcpp.so",
+      "mode": "exact",
+      "priority": 3124,
+      "label": "Spectrum",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspectrumcpp.so.json",
+      "examples": {
+        "positive": [
+          "libspectrumcpp.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3125,
+      "type": 0,
+      "name": "libspectrumfbjni.so",
+      "mode": "exact",
+      "priority": 3125,
+      "label": "Spectrum",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspectrumfbjni.so.json",
+      "examples": {
+        "positive": [
+          "libspectrumfbjni.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3126,
+      "type": 0,
+      "name": "libspectrumpluginjpeg.so",
+      "mode": "exact",
+      "priority": 3126,
+      "label": "Spectrum",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspectrumpluginjpeg.so.json",
+      "examples": {
+        "positive": [
+          "libspectrumpluginjpeg.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3127,
+      "type": 0,
+      "name": "libspectrumpluginpng.so",
+      "mode": "exact",
+      "priority": 3127,
+      "label": "Spectrum",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspectrumpluginpng.so.json",
+      "examples": {
+        "positive": [
+          "libspectrumpluginpng.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3128,
+      "type": 0,
+      "name": "libspectrumpluginwebp.so",
+      "mode": "exact",
+      "priority": 3128,
+      "label": "Spectrum",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspectrumpluginwebp.so.json",
+      "examples": {
+        "positive": [
+          "libspectrumpluginwebp.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3129,
+      "type": 0,
+      "name": "libspectrumpluginplatform.so",
+      "mode": "exact",
+      "priority": 3129,
+      "label": "Spectrum",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspectrumpluginplatform.so.json",
+      "examples": {
+        "positive": [
+          "libspectrumpluginplatform.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3133,
+      "type": 0,
+      "name": "libspectrumpluginavif.so",
+      "mode": "exact",
+      "priority": 3133,
+      "label": "Spectrum",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspectrumpluginavif.so.json",
+      "examples": {
+        "positive": [
+          "libspectrumpluginavif.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

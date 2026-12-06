@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "747FD7A4-6BBE-43F5-83ED-F4AA541C6601",
+  "iconId": "ic_lib_bilibili",
+  "data": [
+    {
+      "data": {
+        "description": "一个 SharedPreferences 的包装器，真正支持跨多进程共享数据。",
+        "dev_team": "Bilibili",
+        "label": "Xpref",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": "https://github.com/bilibili/xpref"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "A wrapper for SharedPreferences that truly supports cross-process data sharing.",
+        "dev_team": "Bilibili",
+        "label": "Xpref",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": "https://github.com/bilibili/xpref"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 782,
+      "type": 4,
+      "name": "com.bilibili.xpref.XprefProvider",
+      "mode": "exact",
+      "priority": 782,
+      "label": "Xpref",
+      "iconId": "ic_lib_bilibili",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "providers-libs/com/bilibili/xpref/XprefProvider.json",
+      "examples": {
+        "positive": [
+          "com.bilibili.xpref.XprefProvider"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

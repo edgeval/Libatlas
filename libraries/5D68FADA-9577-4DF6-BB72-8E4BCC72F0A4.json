@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "5D68FADA-9577-4DF6-BB72-8E4BCC72F0A4",
+  "iconId": "ic_lib_umeng",
+  "data": [
+    {
+      "data": {
+        "description": "帮助应用或游戏快速具备国内外多平台分享、第三方登录功能，SDK 包小，集成成本低，平台覆盖全。",
+        "dev_team": "Umeng",
+        "label": "U-Share 社会化分享",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": "https://www.umeng.com/social"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Helps applications or games quickly have multi-platform sharing and third-party login functions domestically and internationally. The SDK package is small, integration costs are low, and platform coverage is complete.",
+        "dev_team": "Umeng",
+        "label": "U-Share Social Sharing",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": "https://www.umeng.com/social"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 353,
+      "type": 2,
+      "name": "com.umeng.socialize.media.WBShareCallBackActivity",
+      "mode": "exact",
+      "priority": 353,
+      "label": "U-Share",
+      "iconId": "ic_lib_umeng",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "activities-libs/com/umeng/socialize/media/WBShareCallBackActivity.json",
+      "examples": {
+        "positive": [
+          "com.umeng.socialize.media.WBShareCallBackActivity"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

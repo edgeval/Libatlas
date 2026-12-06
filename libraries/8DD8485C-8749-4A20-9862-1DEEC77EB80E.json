@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "8DD8485C-8749-4A20-9862-1DEEC77EB80E",
+  "iconId": "ic_lib_jetpack",
+  "data": [
+    {
+      "data": {
+        "description": "创建一个包装，使开发人员更容易地提供 PendingIntent。",
+        "dev_team": "Google",
+        "label": "Jetpack Remote Callback",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": "https://developer.android.com/jetpack/androidx/releases/media/"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Create a wrapper to make it easier for developers to provide PendingIntent.",
+        "dev_team": "Google",
+        "label": "Jetpack Remote Callback",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": "https://developer.android.com/jetpack/androidx/releases/media/"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 426,
+      "type": 3,
+      "name": "androidx.remotecallback.ProviderRelayReceiver",
+      "mode": "exact",
+      "priority": 426,
+      "label": "Jetpack Remote Callback",
+      "iconId": "ic_lib_jetpack",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "receivers-libs/androidx/remotecallback/ProviderRelayReceiver.json",
+      "examples": {
+        "positive": [
+          "androidx.remotecallback.ProviderRelayReceiver"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

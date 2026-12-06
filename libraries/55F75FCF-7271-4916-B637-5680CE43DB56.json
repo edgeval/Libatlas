@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "55F75FCF-7271-4916-B637-5680CE43DB56",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "这是一个适用于 ABSCL 的服务类。",
+        "dev_team": "Absinthe",
+        "label": "ABSCL",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": ""
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "This is a service class for ABSCL",
+        "dev_team": "Absinthe",
+        "label": "ABSCL",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": ""
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 2379,
+      "type": 9,
+      "name": "no.nordicsemi.android.support.v18.ACTION_FOUND",
+      "mode": "exact",
+      "priority": 2379,
+      "label": "ABSCL",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "actions-libs/no.nordicsemi.android.support.v18.ACTION_FOUND.json",
+      "examples": {
+        "positive": [
+          "no.nordicsemi.android.support.v18.ACTION_FOUND"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

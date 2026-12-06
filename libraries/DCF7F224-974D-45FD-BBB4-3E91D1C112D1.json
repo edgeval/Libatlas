@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 5,
+  "uuid": "DCF7F224-974D-45FD-BBB4-3E91D1C112D1",
+  "iconId": "ic_lib_android",
+  "data": [
+    {
+      "data": {
+        "description": "Fcitx 5 是一个通用输入法框架（快速短语模块）。",
+        "dev_team": "Fcitx / Fcitx 5 for Android",
+        "label": "Fcitx 5",
+        "rule_contributors": [
+          "WhiredPlanck"
+        ],
+        "source_link": "https://github.com/fcitx/fcitx5"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Fcitx 5 is a generic input method framework (quick phrase module).",
+        "dev_team": "Fcitx / Fcitx 5 for Android",
+        "label": "Fcitx 5",
+        "rule_contributors": [
+          "WhiredPlanck"
+        ],
+        "source_link": "https://github.com/fcitx/fcitx5"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 1911,
+      "type": 0,
+      "name": "libquickphrase.so",
+      "mode": "exact",
+      "priority": 1911,
+      "label": "Fcitx 5",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libquickphrase.so.json",
+      "examples": {
+        "positive": [
+          "libquickphrase.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 1915,
+      "type": 0,
+      "name": "libclipboard.so",
+      "mode": "exact",
+      "priority": 1915,
+      "label": "Fcitx 5",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libclipboard.so.json",
+      "examples": {
+        "positive": [
+          "libclipboard.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "Fcitx 5 是一个通用输入法框架（快速短语模块）。",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Fcitx 5 is a generic input method framework (clipboard module).",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 1917,
+      "type": 0,
+      "name": "libFcitx5Core.so",
+      "mode": "exact",
+      "priority": 1917,
+      "label": "Fcitx 5",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libFcitx5Core.so.json",
+      "examples": {
+        "positive": [
+          "libFcitx5Core.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "Fcitx 5 是一个通用输入法框架（快速短语模块）。",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Fcitx 5 is a generic input method framework (core module).",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 1930,
+      "type": 0,
+      "name": "libspell.so",
+      "mode": "exact",
+      "priority": 1930,
+      "label": "Fcitx 5",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libspell.so.json",
+      "examples": {
+        "positive": [
+          "libspell.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "Fcitx 5 是一个通用输入法框架（快速短语模块）。",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Fcitx 5 is a generic input method framework (spell module).",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 1931,
+      "type": 0,
+      "name": "libimselector.so",
+      "mode": "exact",
+      "priority": 1931,
+      "label": "Fcitx 5",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libimselector.so.json",
+      "examples": {
+        "positive": [
+          "libimselector.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "Fcitx 5 是一个通用输入法框架（快速短语模块）。",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Fcitx 5 is a generic input method framework (imselector module).",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 1935,
+      "type": 0,
+      "name": "libFcitx5Utils.so",
+      "mode": "exact",
+      "priority": 1935,
+      "label": "Fcitx 5",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libFcitx5Utils.so.json",
+      "examples": {
+        "positive": [
+          "libFcitx5Utils.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "Fcitx 5 是一个通用输入法框架（快速短语模块）。",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Fcitx 5 is a generic input method framework (utils lib module).",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 1947,
+      "type": 0,
+      "name": "libunicode.so",
+      "mode": "exact",
+      "priority": 1947,
+      "label": "Fcitx 5",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libunicode.so.json",
+      "examples": {
+        "positive": [
+          "libunicode.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "Fcitx 5 是一个通用输入法框架（快速短语模块）。",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Fcitx 5 is a generic input method framework (unicode module).",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 1958,
+      "type": 0,
+      "name": "libFcitx5Config.so",
+      "mode": "exact",
+      "priority": 1958,
+      "label": "Fcitx 5",
+      "iconId": "ic_lib_android",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libFcitx5Config.so.json",
+      "examples": {
+        "positive": [
+          "libFcitx5Config.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "Fcitx 5 是一个通用输入法框架（快速短语模块）。",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Fcitx 5 is a generic input method framework (config lib module).",
+            "dev_team": "Fcitx / Fcitx 5 for Android",
+            "label": "Fcitx 5",
+            "rule_contributors": [
+              "WhiredPlanck"
+            ],
+            "source_link": "https://github.com/fcitx/fcitx5"
+          },
+          "locale": "en"
+        }
+      ]
+    }
+  ],
+  "unreferencedDescriptions": []
+}

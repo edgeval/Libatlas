@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 5,
+  "uuid": "14B3DD47-C07A-4B1C-886B-4FDBBFAFF0B7",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "通过用户同意的带宽共享为应用提供收益的 SDK。",
+        "dev_team": "Cash Raven",
+        "label": "Cash Raven",
+        "rule_contributors": [
+          "autovalue"
+        ],
+        "source_link": "https://cashraven.io/docs"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "SDK that monetizes applications through user-consented bandwidth sharing.",
+        "dev_team": "Cash Raven",
+        "label": "Cash Raven",
+        "rule_contributors": [
+          "autovalue"
+        ],
+        "source_link": "https://cashraven.io/docs"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 3109,
+      "type": 1,
+      "name": "io.cashraven.sdk.ForegroundService",
+      "mode": "exact",
+      "priority": 3109,
+      "label": "Cash Raven",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "services-libs/io/cashraven/sdk/ForegroundService.json",
+      "examples": {
+        "positive": [
+          "io.cashraven.sdk.ForegroundService"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3110,
+      "type": 3,
+      "name": "io.cashraven.sdk.BootCompletedReceiver",
+      "mode": "exact",
+      "priority": 3110,
+      "label": "Cash Raven",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "receivers-libs/io/cashraven/sdk/BootCompletedReceiver.json",
+      "examples": {
+        "positive": [
+          "io.cashraven.sdk.BootCompletedReceiver"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

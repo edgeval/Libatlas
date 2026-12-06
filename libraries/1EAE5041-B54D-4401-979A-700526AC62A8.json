@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 5,
+  "uuid": "1EAE5041-B54D-4401-979A-700526AC62A8",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "使用 C/C++ 实现的大语言模型推理库。",
+        "dev_team": "ggml-org",
+        "label": "llama.cpp",
+        "rule_contributors": [
+          "Straosp"
+        ],
+        "source_link": "https://github.com/ggml-org/llama.cpp"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Large language model inference library implemented in C/C++.",
+        "dev_team": "ggml-org",
+        "label": "llama.cpp",
+        "rule_contributors": [
+          "Straosp"
+        ],
+        "source_link": "https://github.com/ggml-org/llama.cpp"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 2974,
+      "type": 0,
+      "name": "libllama.so",
+      "mode": "exact",
+      "priority": 2974,
+      "label": "llama.cpp",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libllama.so.json",
+      "examples": {
+        "positive": [
+          "libllama.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3092,
+      "type": 0,
+      "name": "libllama-common.so",
+      "mode": "exact",
+      "priority": 3092,
+      "label": "llama.cpp",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libllama-common.so.json",
+      "examples": {
+        "positive": [
+          "libllama-common.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

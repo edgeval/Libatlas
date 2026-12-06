@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "C3B1C90C-7A7F-4938-86DB-5680932EDDE5",
+  "iconId": "ic_lib_oracle",
+  "data": [
+    {
+      "data": {
+        "description": "libdevinfo 库提供用于访问所有公共设备配置数据的接口。",
+        "dev_team": "Oracle",
+        "label": "libdevinfo",
+        "rule_contributors": [
+          "binx6"
+        ],
+        "source_link": "https://docs.oracle.com/cd/E36784_01/html/E36873/libdevinfo-3lib.html"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "libdevinfo library provides interfaces for accessing all public device configuration data.",
+        "dev_team": "Oracle",
+        "label": "libdevinfo",
+        "rule_contributors": [
+          "binx6"
+        ],
+        "source_link": "https://docs.oracle.com/cd/E36784_01/html/E36873/libdevinfo-3lib.html"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 1598,
+      "type": 0,
+      "name": "libdevinfo.so",
+      "mode": "exact",
+      "priority": 1598,
+      "label": "libdevinfo",
+      "iconId": "ic_lib_oracle",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libdevinfo.so.json",
+      "examples": {
+        "positive": [
+          "libdevinfo.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

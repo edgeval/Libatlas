@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 5,
+  "uuid": "00366AB5-CE1E-4647-BEB5-4B1F87D998DA",
+  "iconId": "ic_lib_tencent",
+  "data": [
+    {
+      "data": {
+        "description": "腾讯核心内部服务，二十年技术沉淀，助你成就更高梦想。",
+        "dev_team": "Tencent",
+        "label": "腾讯开放平台",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": "https://open.tencent.com/"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Tencent core internal services, twenty years of technical accumulation, help you achieve higher dreams.",
+        "dev_team": "Tencent",
+        "label": "Tencent Open Platform",
+        "rule_contributors": [
+          "Absinthe"
+        ],
+        "source_link": "https://open.tencent.com/"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 288,
+      "type": 2,
+      "name": "com.tencent.connect.common.AssistActivity",
+      "mode": "exact",
+      "priority": 288,
+      "label": "腾讯开放平台",
+      "iconId": "ic_lib_tencent",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "activities-libs/com/tencent/connect/common/AssistActivity.json",
+      "examples": {
+        "positive": [
+          "com.tencent.connect.common.AssistActivity"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 290,
+      "type": 2,
+      "name": "com.tencent.tauth.AuthActivity",
+      "mode": "exact",
+      "priority": 290,
+      "label": "腾讯开放平台",
+      "iconId": "ic_lib_tencent",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "activities-libs/com/tencent/tauth/AuthActivity.json",
+      "examples": {
+        "positive": [
+          "com.tencent.tauth.AuthActivity"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

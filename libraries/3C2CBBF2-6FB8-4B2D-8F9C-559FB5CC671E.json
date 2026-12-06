@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "3C2CBBF2-6FB8-4B2D-8F9C-559FB5CC671E",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "基于 libvterm 的新型 Android 终端模拟器。",
+        "dev_team": "maoabc",
+        "label": "aterminal",
+        "rule_contributors": [
+          "binx6"
+        ],
+        "source_link": "https://github.com/maoabc/aterminal"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "The new terminal emulator on Android is based on libvterm.",
+        "dev_team": "maoabc",
+        "label": "aterminal",
+        "rule_contributors": [
+          "binx6"
+        ],
+        "source_link": "https://github.com/maoabc/aterminal"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 2201,
+      "type": 0,
+      "name": "libaterm.so",
+      "mode": "exact",
+      "priority": 2201,
+      "label": "aterminal",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libaterm.so.json",
+      "examples": {
+        "positive": [
+          "libaterm.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

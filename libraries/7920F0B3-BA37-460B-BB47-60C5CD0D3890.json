@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "7920F0B3-BA37-460B-BB47-60C5CD0D3890",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "适用于 React Native 的 SQLite3 本机插件。",
+        "dev_team": "Andrzej Porebski",
+        "label": "react-native-sqlite-storage",
+        "rule_contributors": [
+          "chengyuhui"
+        ],
+        "source_link": "https://github.com/andpor/react-native-sqlite-storage"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "SQLite3 Native Plugin for React Native",
+        "dev_team": "Andrzej Porebski",
+        "label": "react-native-sqlite-storage",
+        "rule_contributors": [
+          "chengyuhui"
+        ],
+        "source_link": "https://github.com/andpor/react-native-sqlite-storage"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 1572,
+      "type": 0,
+      "name": "libsqlc-native-driver.so",
+      "mode": "exact",
+      "priority": 1572,
+      "label": "react-native-sqlite-storage",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libsqlc-native-driver.so.json",
+      "examples": {
+        "positive": [
+          "libsqlc-native-driver.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

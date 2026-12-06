@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 5,
+  "uuid": "D1F25FE5-3F02-49C8-BFF4-F3B1DCF7492B",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "字节跳动开发的 Babit Multimedia Framework 及其客户端多媒体处理组件。",
+        "dev_team": "ByteDance",
+        "label": "BMF",
+        "rule_contributors": [
+          "crrashh1542"
+        ],
+        "source_link": "https://github.com/BabitMF/bmf"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Babit Multimedia Framework and its client-side multimedia processing components, developed by ByteDance.",
+        "dev_team": "ByteDance",
+        "label": "BMF",
+        "rule_contributors": [
+          "crrashh1542"
+        ],
+        "source_link": "https://github.com/BabitMF/bmf"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 3038,
+      "type": 0,
+      "name": "libbmf_hydra.so",
+      "mode": "exact",
+      "priority": 3038,
+      "label": "BMF",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbmf_hydra.so.json",
+      "examples": {
+        "positive": [
+          "libbmf_hydra.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3039,
+      "type": 0,
+      "name": "libbmf_hydra_lite.so",
+      "mode": "exact",
+      "priority": 3039,
+      "label": "BMF",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbmf_hydra_lite.so.json",
+      "examples": {
+        "positive": [
+          "libbmf_hydra_lite.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3040,
+      "type": 0,
+      "name": "libbmf_mods.so",
+      "mode": "exact",
+      "priority": 3040,
+      "label": "BMF",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbmf_mods.so.json",
+      "examples": {
+        "positive": [
+          "libbmf_mods.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

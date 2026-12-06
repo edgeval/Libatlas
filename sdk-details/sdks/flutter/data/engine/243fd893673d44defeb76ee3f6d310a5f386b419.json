@@ -1,0 +1,12 @@
+{
+  "engine": "243fd893673d44defeb76ee3f6d310a5f386b419",
+  "releases": [
+    {
+      "flutter": "3.50.2",
+      "dart": "3.14.2",
+      "channel": "stable",
+      "framework": "7ba05ddf9b7af365a5d690bd7c42718d74a17a75",
+      "release_date": "2026-12-05T00:07:12.852735Z"
+    }
+  ]
+}

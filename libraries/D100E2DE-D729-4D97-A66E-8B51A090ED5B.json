@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 5,
+  "uuid": "D100E2DE-D729-4D97-A66E-8B51A090ED5B",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "MuPDF 是一个轻量级的 PDF、XPS 和电子书查看器。",
+        "dev_team": "Artifex Software Inc.",
+        "label": "MuPDF",
+        "rule_contributors": [
+          "XieyilinMain",
+          "nnxfb"
+        ],
+        "source_link": "https://mupdf.com/"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "MuPDF is a lightweight PDF, XPS, and E-book viewer.",
+        "dev_team": "Artifex Software Inc.",
+        "label": "MuPDF",
+        "rule_contributors": [
+          "XieyilinMain",
+          "nnxfb"
+        ],
+        "source_link": "https://mupdf.com/"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 1773,
+      "type": 0,
+      "name": "libMuPDF.so",
+      "mode": "exact",
+      "priority": 1773,
+      "label": "MuPDF",
+      "iconId": null,
+      "regexName": "mupdf_uppercase",
+      "hasDetail": true,
+      "legacyPath": "native-libs/regex/mupdf_uppercase.json",
+      "examples": {
+        "positive": [
+          "libMuPDF.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3090,
+      "type": 0,
+      "name": "libmupdf.so",
+      "mode": "exact",
+      "priority": 3090,
+      "label": "MuPDF",
+      "iconId": "ic_lib_mupdf",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libmupdf.so.json",
+      "examples": {
+        "positive": [
+          "libmupdf.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

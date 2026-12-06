@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 5,
+  "uuid": "EC0AAF53-64E3-49E8-95CC-8A8ABE8465A1",
+  "iconId": "ic_lib_bytedance",
+  "data": [
+    {
+      "data": {
+        "description": "BytePlus RTC 支持全球范围内高可靠、高并发且低延迟的实时通信，并提供允许各种形式在线互动的服务。",
+        "dev_team": "ByteDance",
+        "label": "BytePlus RTC",
+        "rule_contributors": [
+          "yfdyh000"
+        ],
+        "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/docs-66812"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "BytePlus RTC enables highly reliable, concurrent and low latency real-time communication across the globe and provides a service that allows various forms of online interaction.",
+        "dev_team": "ByteDance",
+        "label": "BytePlus RTC",
+        "rule_contributors": [
+          "yfdyh000"
+        ],
+        "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/docs-66812"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 2608,
+      "type": 0,
+      "name": "libAGFX.so",
+      "mode": "exact",
+      "priority": 2608,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libAGFX.so.json",
+      "examples": {
+        "positive": [
+          "libAGFX.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 2631,
+      "type": 0,
+      "name": "libRTCFFmpeg.so",
+      "mode": "exact",
+      "priority": 2631,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libRTCFFmpeg.so.json",
+      "examples": {
+        "positive": [
+          "libRTCFFmpeg.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 2635,
+      "type": 0,
+      "name": "libbdaudioeffect.so",
+      "mode": "exact",
+      "priority": 2635,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbdaudioeffect.so.json",
+      "examples": {
+        "positive": [
+          "libbdaudioeffect.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 2637,
+      "type": 0,
+      "name": "libbytenn.so",
+      "mode": "exact",
+      "priority": 2637,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytenn.so.json",
+      "examples": {
+        "positive": [
+          "libbytenn.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 2638,
+      "type": 0,
+      "name": "libbyteplusrtc.so",
+      "mode": "exact",
+      "priority": 2638,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbyteplusrtc.so.json",
+      "examples": {
+        "positive": [
+          "libbyteplusrtc.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 2639,
+      "type": 0,
+      "name": "libbytertc_ffmpeg_audio_extension.so",
+      "mode": "exact",
+      "priority": 2639,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytertc_ffmpeg_audio_extension.so.json",
+      "examples": {
+        "positive": [
+          "libbytertc_ffmpeg_audio_extension.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 2640,
+      "type": 0,
+      "name": "libbytevc0.so",
+      "mode": "exact",
+      "priority": 2640,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytevc0.so.json",
+      "examples": {
+        "positive": [
+          "libbytevc0.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3041,
+      "type": 0,
+      "name": "libbytertc_vp8codec_extension.so",
+      "mode": "exact",
+      "priority": 3041,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytertc_vp8codec_extension.so.json",
+      "examples": {
+        "positive": [
+          "libbytertc_vp8codec_extension.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "BytePlus RTC 实时音视频 SDK 的原生插件，提供编解码与音视频处理能力；部分媒体组件可由多个字节 SDK 共享。",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Native plugins for BytePlus RTC providing codecs and audio/video processing; some media components are shared across ByteDance SDKs.",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 3042,
+      "type": 0,
+      "name": "libbytertc_fdk-aac_extension.so",
+      "mode": "exact",
+      "priority": 3042,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytertc_fdk-aac_extension.so.json",
+      "examples": {
+        "positive": [
+          "libbytertc_fdk-aac_extension.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "BytePlus RTC 实时音视频 SDK 的原生插件，提供编解码与音视频处理能力；部分媒体组件可由多个字节 SDK 共享。",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Native plugins for BytePlus RTC providing codecs and audio/video processing; some media components are shared across ByteDance SDKs.",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 3043,
+      "type": 0,
+      "name": "libbytertc_license_extension.so",
+      "mode": "exact",
+      "priority": 3043,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytertc_license_extension.so.json",
+      "examples": {
+        "positive": [
+          "libbytertc_license_extension.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "BytePlus RTC 实时音视频 SDK 的原生插件，提供编解码与音视频处理能力；部分媒体组件可由多个字节 SDK 共享。",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Native plugins for BytePlus RTC providing codecs and audio/video processing; some media components are shared across ByteDance SDKs.",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 3044,
+      "type": 0,
+      "name": "libbytertc_nico_extension.so",
+      "mode": "exact",
+      "priority": 3044,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytertc_nico_extension.so.json",
+      "examples": {
+        "positive": [
+          "libbytertc_nico_extension.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "BytePlus RTC 实时音视频 SDK 的原生插件，提供编解码与音视频处理能力；部分媒体组件可由多个字节 SDK 共享。",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Native plugins for BytePlus RTC providing codecs and audio/video processing; some media components are shared across ByteDance SDKs.",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 3045,
+      "type": 0,
+      "name": "libbytertc_videodenoise_extension.so",
+      "mode": "exact",
+      "priority": 3045,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytertc_videodenoise_extension.so.json",
+      "examples": {
+        "positive": [
+          "libbytertc_videodenoise_extension.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "BytePlus RTC 实时音视频 SDK 的原生插件，提供编解码与音视频处理能力；部分媒体组件可由多个字节 SDK 共享。",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Native plugins for BytePlus RTC providing codecs and audio/video processing; some media components are shared across ByteDance SDKs.",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 3046,
+      "type": 0,
+      "name": "libbytertc_videosharpen_extension.so",
+      "mode": "exact",
+      "priority": 3046,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytertc_videosharpen_extension.so.json",
+      "examples": {
+        "positive": [
+          "libbytertc_videosharpen_extension.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "BytePlus RTC 实时音视频 SDK 的原生插件，提供编解码与音视频处理能力；部分媒体组件可由多个字节 SDK 共享。",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Native plugins for BytePlus RTC providing codecs and audio/video processing; some media components are shared across ByteDance SDKs.",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 3047,
+      "type": 0,
+      "name": "libbytertc_videosr_extension.so",
+      "mode": "exact",
+      "priority": 3047,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libbytertc_videosr_extension.so.json",
+      "examples": {
+        "positive": [
+          "libbytertc_videosr_extension.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "BytePlus RTC 实时音视频 SDK 的原生插件，提供编解码与音视频处理能力；部分媒体组件可由多个字节 SDK 共享。",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Native plugins for BytePlus RTC providing codecs and audio/video processing; some media components are shared across ByteDance SDKs.",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "en"
+        }
+      ]
+    },
+    {
+      "id": 3048,
+      "type": 0,
+      "name": "libh265enc.so",
+      "mode": "exact",
+      "priority": 3048,
+      "label": "BytePlus RTC",
+      "iconId": "ic_lib_bytedance",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libh265enc.so.json",
+      "examples": {
+        "positive": [
+          "libh265enc.so"
+        ],
+        "negative": []
+      },
+      "detailData": [
+        {
+          "data": {
+            "description": "BytePlus RTC 实时音视频 SDK 的原生插件，提供编解码与音视频处理能力；部分媒体组件可由多个字节 SDK 共享。",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "zh-Hans"
+        },
+        {
+          "data": {
+            "description": "Native plugins for BytePlus RTC providing codecs and audio/video processing; some media components are shared across ByteDance SDKs.",
+            "dev_team": "ByteDance",
+            "label": "BytePlus RTC",
+            "rule_contributors": [
+              "yfdyh000",
+              "crrashh1542"
+            ],
+            "source_link": "https://docs.byteplus.com/zh-CN/docs/byteplus-rtc/1108726"
+          },
+          "locale": "en"
+        }
+      ]
+    }
+  ],
+  "unreferencedDescriptions": []
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 5,
+  "uuid": "6C18D62D-F57E-422C-9CDA-BFF78B5F67A5",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "JC Player 是用于 Android 音频播放的 Java 库，提供播放服务与通知控制组件。",
+        "dev_team": "Jean Sanchez",
+        "label": "JC Player",
+        "rule_contributors": [
+          "ASimpUsr"
+        ],
+        "source_link": "https://github.com/jeancsanchez/JcPlayer"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "JC Player is a Java audio player library for Android with playback service and notification control components.",
+        "dev_team": "Jean Sanchez",
+        "label": "JC Player",
+        "rule_contributors": [
+          "ASimpUsr"
+        ],
+        "source_link": "https://github.com/jeancsanchez/JcPlayer"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 3106,
+      "type": 1,
+      "name": "com.example.jean.jcplayer.service.JcPlayerService",
+      "mode": "exact",
+      "priority": 3106,
+      "label": "JC Player",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "services-libs/com/example/jean/jcplayer/service/JcPlayerService.json",
+      "examples": {
+        "positive": [
+          "com.example.jean.jcplayer.service.JcPlayerService"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3107,
+      "type": 3,
+      "name": "com.example.jean.jcplayer.service.notification.JcPlayerNotificationReceiver",
+      "mode": "exact",
+      "priority": 3107,
+      "label": "JC Player",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "receivers-libs/com/example/jean/jcplayer/service/notification/JcPlayerNotificationReceiver.json",
+      "examples": {
+        "positive": [
+          "com.example.jean.jcplayer.service.notification.JcPlayerNotificationReceiver"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3118,
+      "type": 0,
+      "name": "libjcplayer.so",
+      "mode": "exact",
+      "priority": 3118,
+      "label": "JC Player",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libjcplayer.so.json",
+      "examples": {
+        "positive": [
+          "libjcplayer.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

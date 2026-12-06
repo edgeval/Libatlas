@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "107614AB-92EE-4681-BF7E-EAF85EB5F45C",
+  "iconId": "ic_lib_google",
+  "data": [
+    {
+      "data": {
+        "description": "libyuv 是一个开源项目，包含 YUV 缩放和转换功能。",
+        "dev_team": "Google",
+        "label": "libhfyuv",
+        "rule_contributors": [
+          "yfdyh000"
+        ],
+        "source_link": "https://chromium.googlesource.com/libyuv/libyuv/"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "libyuv is an open source project that includes YUV scaling and conversion functionality.",
+        "dev_team": "Google",
+        "label": "libhfyuv",
+        "rule_contributors": [
+          "yfdyh000"
+        ],
+        "source_link": "https://chromium.googlesource.com/libyuv/libyuv/"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 1246,
+      "type": 0,
+      "name": "libhfyuv.so",
+      "mode": "exact",
+      "priority": 1246,
+      "label": "libhfyuv",
+      "iconId": "ic_lib_google",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libhfyuv.so.json",
+      "examples": {
+        "positive": [
+          "libhfyuv.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

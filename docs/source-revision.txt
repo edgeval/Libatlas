@@ -1,0 +1,5 @@
+tree 2458ab52596b1700c7240f3921c930823af392d6
+author Codex <codex@users.noreply.github.com> 1796531090 -0800
+committer Codex <codex@users.noreply.github.com> 1796531090 -0800
+
+Convert LibChecker v4 data to the LibAtlas v5 schema

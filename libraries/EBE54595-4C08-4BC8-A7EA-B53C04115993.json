@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "EBE54595-4C08-4BC8-A7EA-B53C04115993",
+  "iconId": "ic_lib_godot",
+  "data": [
+    {
+      "data": {
+        "description": "开源游戏引擎。",
+        "dev_team": "Godot Developers",
+        "label": "Godot Engine",
+        "rule_contributors": [
+          "Ahopness"
+        ],
+        "source_link": "https://godotengine.org/"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Open source game engine.",
+        "dev_team": "Godot Developers",
+        "label": "Godot Engine",
+        "rule_contributors": [
+          "Ahopness"
+        ],
+        "source_link": "https://godotengine.org/"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 958,
+      "type": 0,
+      "name": "libgodot_android.so",
+      "mode": "exact",
+      "priority": 958,
+      "label": "Godot Engine",
+      "iconId": "ic_lib_godot",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libgodot_android.so.json",
+      "examples": {
+        "positive": [
+          "libgodot_android.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

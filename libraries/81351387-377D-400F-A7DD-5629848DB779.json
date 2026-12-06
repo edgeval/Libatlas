@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 5,
+  "uuid": "81351387-377D-400F-A7DD-5629848DB779",
+  "iconId": "ic_lib_datadome",
+  "data": [
+    {
+      "data": {
+        "description": "为 Android 应用提供请求保护与验证挑战的 SDK。",
+        "dev_team": "DataDome",
+        "label": "DataDome",
+        "rule_contributors": [
+          "sebastien46"
+        ],
+        "source_link": "https://docs.datadome.co/docs/sdk-android"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Request protection and verification challenges for Android applications.",
+        "dev_team": "DataDome",
+        "label": "DataDome",
+        "rule_contributors": [
+          "sebastien46"
+        ],
+        "source_link": "https://docs.datadome.co/docs/sdk-android"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 3008,
+      "type": 0,
+      "name": "libaot-CoreDataDomeSDK.Android.dll.so",
+      "mode": "exact",
+      "priority": 3008,
+      "label": "DataDome",
+      "iconId": "ic_lib_datadome",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libaot-CoreDataDomeSDK.Android.dll.so.json",
+      "examples": {
+        "positive": [
+          "libaot-CoreDataDomeSDK.Android.dll.so"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3009,
+      "type": 2,
+      "name": "co.datadome.sdk.CaptchaActivity",
+      "mode": "exact",
+      "priority": 3009,
+      "label": "DataDome",
+      "iconId": "ic_lib_datadome",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "activities-libs/co/datadome/sdk/CaptchaActivity.json",
+      "examples": {
+        "positive": [
+          "co.datadome.sdk.CaptchaActivity"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3010,
+      "type": 2,
+      "name": "co.datadome.sdk.ChallengeActivity",
+      "mode": "exact",
+      "priority": 3010,
+      "label": "DataDome",
+      "iconId": "ic_lib_datadome",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "activities-libs/co/datadome/sdk/ChallengeActivity.json",
+      "examples": {
+        "positive": [
+          "co.datadome.sdk.ChallengeActivity"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "id": 3011,
+      "type": 2,
+      "name": "co.datadome.sdk.implementation.ui.challenge.ChallengeActivity",
+      "mode": "exact",
+      "priority": 3011,
+      "label": "DataDome",
+      "iconId": "ic_lib_datadome",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "activities-libs/co/datadome/sdk/implementation/ui/challenge/ChallengeActivity.json",
+      "examples": {
+        "positive": [
+          "co.datadome.sdk.implementation.ui.challenge.ChallengeActivity"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

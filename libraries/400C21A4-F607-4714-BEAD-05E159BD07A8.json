@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "400C21A4-F607-4714-BEAD-05E159BD07A8",
+  "iconId": "ic_lib_google",
+  "data": [
+    {
+      "data": {
+        "description": "构建应用内导航，使用用户喜爱的地图。",
+        "dev_team": "Google",
+        "label": "Google Map SDK",
+        "rule_contributors": [
+          "WOLFRAZOR"
+        ],
+        "source_link": "https://mapsplatform.google.com/maps-products/navigation-sdk/"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Build in-app navigation with the maps users love.",
+        "dev_team": "Google",
+        "label": "Google Map SDK",
+        "rule_contributors": [
+          "WOLFRAZOR"
+        ],
+        "source_link": "https://mapsplatform.google.com/maps-products/navigation-sdk/"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 2117,
+      "type": 0,
+      "name": "libgmm-jni.so",
+      "mode": "exact",
+      "priority": 2117,
+      "label": "Google Map SDK",
+      "iconId": "ic_lib_google",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libgmm-jni.so.json",
+      "examples": {
+        "positive": [
+          "libgmm-jni.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

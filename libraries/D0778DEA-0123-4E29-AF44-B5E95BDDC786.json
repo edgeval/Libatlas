@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "D0778DEA-0123-4E29-AF44-B5E95BDDC786",
+  "iconId": null,
+  "data": [
+    {
+      "data": {
+        "description": "Quack 提供 Java（Android 和桌面）到 JavaScript 引擎的绑定。Quack 支持 Duktape 和 QuickJS 运行时。",
+        "dev_team": "koush",
+        "label": "Quack",
+        "rule_contributors": [
+          "ag2s20150909"
+        ],
+        "source_link": "https://github.com/koush/quack"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Quack provides Java (Android and desktop) bindings to JavaScript engines. Quack supports both the Duktape and QuickJS runtimes.",
+        "dev_team": "koush",
+        "label": "Quack",
+        "rule_contributors": [
+          "ag2s20150909"
+        ],
+        "source_link": "https://github.com/koush/quack"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 933,
+      "type": 0,
+      "name": "libquack.so",
+      "mode": "exact",
+      "priority": 933,
+      "label": "Quack",
+      "iconId": null,
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libquack.so.json",
+      "examples": {
+        "positive": [
+          "libquack.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

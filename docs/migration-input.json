@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/LibChecker/LibChecker-Rules",
+  "branch": "v4",
+  "commit": "f0facf63b20d076099a75bac514e77109223a1e8",
+  "v4DataVersion": 51,
+  "v4Database": "cloud/rules/v4/rules.db",
+  "v4DatabaseSha256": "66d4b24ea6f9248d35004d919db435f9bbb366f34c5ed5529a3ae9717ddd20a4",
+  "v5SchemaVersion": 5,
+  "v5DataVersion": 52,
+  "ruleCount": 3053,
+  "descriptionCount": 2908,
+  "canonicalLibraryCount": 962,
+  "iconCount": 197,
+  "verifiedOn": "2026-12-06"
+}

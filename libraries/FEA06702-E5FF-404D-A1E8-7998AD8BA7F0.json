@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 5,
+  "uuid": "FEA06702-E5FF-404D-A1E8-7998AD8BA7F0",
+  "iconId": "ic_lib_rn_skia",
+  "data": [
+    {
+      "data": {
+        "description": "使用 Skia 的高性能 2D 图形用于 React Native。",
+        "dev_team": "Shopify",
+        "label": "React Native Skia",
+        "rule_contributors": [
+          "Anormi",
+          "sebastien46"
+        ],
+        "source_link": "https://github.com/Shopify/react-native-skia"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "High-performance 2D graphics for React Native using Skia.",
+        "dev_team": "Shopify",
+        "label": "React Native Skia",
+        "rule_contributors": [
+          "Anormi",
+          "sebastien46"
+        ],
+        "source_link": "https://github.com/Shopify/react-native-skia"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 1508,
+      "type": 0,
+      "name": "librnskia.so",
+      "mode": "exact",
+      "priority": 1508,
+      "label": "React Native Skia",
+      "iconId": "ic_lib_rn_skia",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/librnskia.so.json",
+      "examples": {
+        "positive": [
+          "librnskia.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}

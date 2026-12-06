@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 5,
+  "uuid": "7F02BB86-6A46-4602-A155-8470A821A9D1",
+  "iconId": "ic_lib_google",
+  "data": [
+    {
+      "data": {
+        "description": "Google VR for Android 支持 DayDream 和 Cardboard。",
+        "dev_team": "Google",
+        "label": "Google VR SDK",
+        "rule_contributors": [
+          "ag2s20150909"
+        ],
+        "source_link": "https://github.com/googlevr/gvr-android-sdk"
+      },
+      "locale": "zh-Hans"
+    },
+    {
+      "data": {
+        "description": "Google VR for Android supports DayDream and Cardboard.",
+        "dev_team": "Google",
+        "label": "Google VR SDK",
+        "rule_contributors": [
+          "ag2s20150909"
+        ],
+        "source_link": "https://github.com/googlevr/gvr-android-sdk"
+      },
+      "locale": "en"
+    }
+  ],
+  "matchers": [
+    {
+      "id": 689,
+      "type": 0,
+      "name": "libgvr.so",
+      "mode": "exact",
+      "priority": 689,
+      "label": "Google VR SDK",
+      "iconId": "ic_lib_google",
+      "regexName": null,
+      "hasDetail": true,
+      "legacyPath": "native-libs/libgvr.so.json",
+      "examples": {
+        "positive": [
+          "libgvr.so"
+        ],
+        "negative": []
+      }
+    }
+  ],
+  "unreferencedDescriptions": []
+}
